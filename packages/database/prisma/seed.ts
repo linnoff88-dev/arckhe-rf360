@@ -34,7 +34,7 @@ async function main() {
       update: {},
       create: {
         nome: "Computadores",
-        descricao: "Montagem, manutenção e reparo de desktops e PCs",
+        descricao: "Montagem, manutençêo e reparo de desktops e PCs",
         icone: "monitor",
         ordem: 3,
       },
@@ -108,7 +108,7 @@ async function main() {
         id: "troca-tela-celular",
         especialidadeId: especialidades[0].id,
         nome: "Troca de Tela de Celular",
-        descricao: "Substituição completa do display",
+        descricao: "Substituiçêo completa do display",
         precoMinimo: 150,
         precoMaximo: 600,
         tempoEstimado: 60,
@@ -122,7 +122,7 @@ async function main() {
         id: "troca-bateria-celular",
         especialidadeId: especialidades[0].id,
         nome: "Troca de Bateria de Celular",
-        descricao: "Substituição de bateria com garantia",
+        descricao: "Substituiçêo de bateria com garantia",
         precoMinimo: 80,
         precoMaximo: 250,
         tempoEstimado: 30,
@@ -137,7 +137,7 @@ async function main() {
         id: "troca-tela-notebook",
         especialidadeId: especialidades[1].id,
         nome: "Troca de Tela de Notebook",
-        descricao: "Substituição de display LCD/LED",
+        descricao: "Substituiçêo de display LCD/LED",
         precoMinimo: 300,
         precoMaximo: 800,
         tempoEstimado: 90,
@@ -151,7 +151,7 @@ async function main() {
         id: "troca-teclado-notebook",
         especialidadeId: especialidades[1].id,
         nome: "Troca de Teclado de Notebook",
-        descricao: "Substituição de teclado completo",
+        descricao: "Substituiçêo de teclado completo",
         precoMinimo: 150,
         precoMaximo: 400,
         tempoEstimado: 60,
@@ -165,8 +165,8 @@ async function main() {
       create: {
         id: "formatacao-pc",
         especialidadeId: especialidades[2].id,
-        nome: "Formatação e Instalação de Sistema",
-        descricao: "Formatação, instalação de Windows/Linux e drivers",
+        nome: "Formataçêo e Instalaçêo de Sistema",
+        descricao: "Formataçêo, instalaçêo de Windows/Linux e drivers",
         precoMinimo: 80,
         precoMaximo: 200,
         tempoEstimado: 120,
@@ -179,7 +179,7 @@ async function main() {
       create: {
         id: "limpeza-pc",
         especialidadeId: especialidades[2].id,
-        nome: "Limpeza e Manutenção de PC",
+        nome: "Limpeza e Manutençêo de PC",
         descricao: "Limpeza interna, troca de pasta térmica",
         precoMinimo: 60,
         precoMaximo: 150,
@@ -287,7 +287,7 @@ async function main() {
       create: {
         tipo: BadgeTipo.CINCO_ESTRELAS,
         nome: "5 Estrelas",
-        descricao: "Avaliação média acima de 4.8",
+        descricao: "Avaliaçêo média acima de 4.8",
         icone: "⭐",
         criterio: "Manter média 4.8+ com pelo menos 20 avaliações",
       },
@@ -362,14 +362,14 @@ async function main() {
 
   console.log(`Created ${badges.length} badges`);
 
-  // Criar configurações padrão
+  // Criar configurações padrêo
   await prisma.configuracao.upsert({
     where: { chave: "comissao_plataforma" },
     update: {},
     create: {
       chave: "comissao_plataforma",
       valor: { gratuito: 15, pro: 10, premium: 5 },
-      descricao: "Percentual de comissão por plano (%)",
+      descricao: "Percentual de comissêo por plano (%)",
     },
   });
 

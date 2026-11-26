@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | RF360",
   },
   description:
-    "Encontre técnicos especializados em reparo de eletrônicos na sua região. Celulares, notebooks, TVs, videogames, tablets e mais. Orçamento rápido via WhatsApp, avaliações verificadas e acompanhamento em tempo real.",
+    "Encontre técnicos especializados em reparo de eletrônicos na sua regiêo. Celulares, notebooks, TVs, videogames, tablets e mais. Orçamento rápido via WhatsApp, avaliações verificadas e acompanhamento em tempo real.",
   keywords: [
     "reparo eletrônicos",
     "assistência técnica",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     siteName: "RF360",
     title: "RF360 - Marketplace de Técnicos de Eletrônica",
     description:
-      "Encontre técnicos especializados em reparo de eletrônicos na sua região.",
+      "Encontre técnicos especializados em reparo de eletrônicos na sua regiêo.",
   },
 };
 

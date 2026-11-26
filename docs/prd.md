@@ -1,10 +1,10 @@
 # RF360 - Marketplace de Técnicos de Eletrônica
 ## Product Requirements Document (PRD)
 
-**Versão:** 1.0
+**Versêo:** 1.0
 **Data:** 22/01/2026
 **Autor:** Mary (Business Analyst) + Stakeholder
-**Status:** Draft para Revisão
+**Status:** Draft para Revisêo
 
 ---
 
@@ -13,29 +13,29 @@
 ### 1.1 Goals
 
 - **G1:** Criar uma plataforma que conecte clientes a técnicos especializados em reparo de celulares de forma rápida e confiável
-- **G2:** Permitir que técnicos independentes se cadastrem, construam reputação e expandam sua base de clientes
+- **G2:** Permitir que técnicos independentes se cadastrem, construam reputaçêo e expandam sua base de clientes
 - **G3:** Oferecer atendimento automatizado via WhatsApp com orçamento instantâneo e acompanhamento de OS
-- **G4:** Fornecer dashboard de gestão para técnicos e administradores com métricas em tempo real
-- **G5:** Estabelecer sistema de gamificação que incentive qualidade e fidelização (badges, rankings, avaliações públicas)
-- **G6:** Diferenciar-se de plataformas genéricas (GetNinjas) com foco especializado e modelo de comissão justo
+- **G4:** Fornecer dashboard de gestêo para técnicos e administradores com métricas em tempo real
+- **G5:** Estabelecer sistema de gamificaçêo que incentive qualidade e fidelizaçêo (badges, rankings, avaliações públicas)
+- **G6:** Diferenciar-se de plataformas genéricas (GetNinjas) com foco especializado e modelo de comissêo justo
 
 ### 1.2 Background Context
 
-O mercado brasileiro possui mais de 251 milhões de celulares ativos, com 99% tendo WhatsApp instalado. O setor de assistência técnica de celulares está fragmentado entre lojas físicas sem presença digital e plataformas genéricas como GetNinjas, onde técnicos pagam por leads que frequentemente não convertem.
+O mercado brasileiro possui mais de 251 milhões de celulares ativos, com 99% tendo WhatsApp instalado. O setor de assistência técnica de celulares está fragmentado entre lojas físicas sem presença digital e plataformas genéricas como GetNinjas, onde técnicos pagam por leads que frequentemente nêo convertem.
 
 Existe uma oportunidade clara para uma plataforma especializada que:
-1. Conecte clientes a técnicos verificados por especialidade e localização
+1. Conecte clientes a técnicos verificados por especialidade e localizaçêo
 2. Ofereça transparência total com avaliações e histórico público
 3. Automatize o atendimento inicial via WhatsApp (canal preferido dos brasileiros)
-4. Cobre comissão apenas sobre serviços efetivamente realizados
+4. Cobre comissêo apenas sobre serviços efetivamente realizados
 
-A evolução tecnológica (smartphones dobráveis, componentes miniaturizados, certificações IP) aumenta a demanda por técnicos especializados e certificados.
+A evoluçêo tecnológica (smartphones dobráveis, componentes miniaturizados, certificações IP) aumenta a demanda por técnicos especializados e certificados.
 
 ### 1.3 Change Log
 
-| Data | Versão | Descrição | Autor |
+| Data | Versêo | Descriçêo | Autor |
 |------|--------|-----------|-------|
-| 22/01/2026 | 1.0 | Criação inicial do PRD | Mary (BA) |
+| 22/01/2026 | 1.0 | Criaçêo inicial do PRD | Mary (BA) |
 
 ---
 
@@ -47,33 +47,33 @@ A evolução tecnológica (smartphones dobráveis, componentes miniaturizados, c
 
 - **FR1:** O sistema deve permitir que clientes solicitem orçamento via WhatsApp informando marca, modelo e problema do celular
 - **FR2:** O sistema deve retornar orçamento automático com faixa de preço e prazo estimado baseado no catálogo de serviços
-- **FR3:** O sistema deve permitir que clientes busquem técnicos por especialidade, localização e avaliação
-- **FR4:** O sistema deve exibir perfil público do técnico com: foto, especialidades, avaliações, badges, número de atendimentos e área de atuação
+- **FR3:** O sistema deve permitir que clientes busquem técnicos por especialidade, localizaçêo e avaliaçêo
+- **FR4:** O sistema deve exibir perfil público do técnico com: foto, especialidades, avaliações, badges, número de atendimentos e área de atuaçêo
 - **FR5:** O sistema deve permitir que clientes acompanhem o status da Ordem de Serviço em tempo real via WhatsApp
 - **FR6:** O sistema deve enviar notificações automáticas ao cliente quando o status da OS mudar
-- **FR7:** O sistema deve permitir que clientes avaliem técnicos após conclusão do serviço (1-5 estrelas + comentário)
-- **FR8:** O sistema deve gerar código de indicação único para cada cliente após serviço concluído
+- **FR7:** O sistema deve permitir que clientes avaliem técnicos após conclusêo do serviço (1-5 estrelas + comentário)
+- **FR8:** O sistema deve gerar código de indicaçêo único para cada cliente após serviço concluído
 - **FR9:** O sistema deve permitir handoff para atendimento humano a qualquer momento da conversa
 
 #### Módulo Técnico (Web App)
 
-- **FR10:** O sistema deve permitir cadastro de técnicos com: dados pessoais, especialidades, certificações, área de atuação e fotos
-- **FR11:** O sistema deve exigir validação de documento (CPF/CNPJ) para ativação do perfil do técnico
+- **FR10:** O sistema deve permitir cadastro de técnicos com: dados pessoais, especialidades, certificações, área de atuaçêo e fotos
+- **FR11:** O sistema deve exigir validaçêo de documento (CPF/CNPJ) para ativaçêo do perfil do técnico
 - **FR12:** O sistema deve permitir que técnicos definam seus serviços oferecidos com preços personalizados
 - **FR13:** O sistema deve permitir que técnicos aceitem ou recusem solicitações de orçamento
 - **FR14:** O sistema deve fornecer dashboard ao técnico com: OS em andamento, histórico, faturamento e avaliações
 - **FR15:** O sistema deve permitir que técnicos atualizem o status da OS (Recebido → Diagnóstico → Orçamento → Aprovado → Em Reparo → Concluído → Entregue)
-- **FR16:** O sistema deve exibir ranking do técnico comparado a outros da mesma região
+- **FR16:** O sistema deve exibir ranking do técnico comparado a outros da mesma regiêo
 - **FR17:** O sistema deve conceder badges automaticamente baseado em critérios definidos
 - **FR18:** O sistema deve permitir que técnicos escolham plano de assinatura (Gratuito, Pro, Premium)
 
 #### Módulo Administrativo (Dashboard)
 
 - **FR19:** O sistema deve fornecer dashboard administrativo com métricas globais da plataforma
-- **FR20:** O sistema deve permitir aprovação/rejeição de cadastros de novos técnicos
+- **FR20:** O sistema deve permitir aprovaçêo/rejeiçêo de cadastros de novos técnicos
 - **FR21:** O sistema deve permitir gerenciamento do catálogo base de serviços e preços de referência
 - **FR22:** O sistema deve gerar relatórios de faturamento, comissões e performance
-- **FR23:** O sistema deve permitir moderação de avaliações e resolução de disputas
+- **FR23:** O sistema deve permitir moderaçêo de avaliações e resoluçêo de disputas
 - **FR24:** O sistema deve enviar alertas sobre técnicos com avaliações baixas ou reclamações
 
 #### Módulo de Chat (Atendimento)
@@ -86,7 +86,7 @@ A evolução tecnológica (smartphones dobráveis, componentes miniaturizados, c
 
 #### Módulo de Matching
 
-- **FR30:** O sistema deve fazer matching inteligente entre cliente e técnicos baseado em: especialidade requerida, localização, disponibilidade, avaliação e preço
+- **FR30:** O sistema deve fazer matching inteligente entre cliente e técnicos baseado em: especialidade requerida, localizaçêo, disponibilidade, avaliaçêo e preço
 - **FR31:** O sistema deve apresentar até 3 técnicos recomendados para o cliente escolher
 - **FR32:** O sistema deve considerar o plano do técnico no algoritmo de destaque (Premium > Pro > Gratuito)
 
@@ -101,7 +101,7 @@ A evolução tecnológica (smartphones dobráveis, componentes miniaturizados, c
 #### Segurança
 
 - **NFR4:** Todos os dados sensíveis devem ser criptografados em trânsito (HTTPS) e em repouso
-- **NFR5:** Autenticação deve usar tokens JWT com refresh token
+- **NFR5:** Autenticaçêo deve usar tokens JWT com refresh token
 - **NFR6:** O sistema deve implementar rate limiting para prevenir abuso da API
 - **NFR7:** Senhas devem seguir política de complexidade mínima (8 caracteres, maiúscula, número)
 
@@ -112,14 +112,14 @@ A evolução tecnológica (smartphones dobráveis, componentes miniaturizados, c
 
 #### Escalabilidade
 
-- **NFR10:** A arquitetura deve permitir escala horizontal sem refatoração
+- **NFR10:** A arquitetura deve permitir escala horizontal sem refatoraçêo
 - **NFR11:** O sistema deve usar filas para processamento de webhooks WhatsApp
 
 #### Compliance
 
 - **NFR12:** O sistema deve estar em conformidade com a LGPD
 - **NFR13:** Usuários devem consentir explicitamente com termos de uso e política de privacidade
-- **NFR14:** Dados de clientes que solicitarem exclusão devem ser anonimizados em até 30 dias
+- **NFR14:** Dados de clientes que solicitarem exclusêo devem ser anonimizados em até 30 dias
 
 #### Usabilidade
 
@@ -136,8 +136,8 @@ Uma interface limpa, moderna e profissional que transmita confiança. O design d
 
 ### 3.2 Key Interaction Paradigms
 
-- **Conversational UI:** Interação principal via WhatsApp com linguagem natural e botões interativos
-- **Dashboard-centric:** Visão consolidada de métricas e ações para técnicos e admins
+- **Conversational UI:** Interaçêo principal via WhatsApp com linguagem natural e botões interativos
+- **Dashboard-centric:** Visêo consolidada de métricas e ações para técnicos e admins
 - **Card-based:** Perfis de técnicos e OS apresentados em cards com informações essenciais
 - **Progressive Disclosure:** Informações detalhadas reveladas sob demanda
 - **Real-time Updates:** Status e notificações atualizados em tempo real via WebSocket
@@ -149,7 +149,7 @@ Uma interface limpa, moderna e profissional que transmita confiança. O design d
 - Fluxo de orçamento guiado
 - Lista de técnicos recomendados
 - Acompanhamento de OS
-- Avaliação pós-serviço
+- Avaliaçêo pós-serviço
 
 #### Cliente (Web - Opcional)
 - Busca de técnicos com filtros
@@ -162,9 +162,9 @@ Uma interface limpa, moderna e profissional que transmita confiança. O design d
 - Lista de OS com status e filtros
 - Detalhe da OS com timeline
 - Perfil público (preview)
-- Configuração de serviços e preços
+- Configuraçêo de serviços e preços
 - Relatórios de performance
-- Gestão de assinatura
+- Gestêo de assinatura
 
 #### Atendente (Web App)
 - Lista de conversas ativas
@@ -174,16 +174,16 @@ Uma interface limpa, moderna e profissional que transmita confiança. O design d
 
 #### Administrador (Web App)
 - Dashboard global
-- Gestão de técnicos
+- Gestêo de técnicos
 - Catálogo de serviços
 - Relatórios financeiros
-- Moderação
+- Moderaçêo
 
 ### 3.4 Accessibility
 
 **WCAG AA** - O sistema deve atender aos critérios de acessibilidade WCAG 2.1 nível AA, incluindo:
 - Contraste adequado de cores
-- Navegação por teclado
+- Navegaçêo por teclado
 - Textos alternativos para imagens
 - Formulários com labels apropriados
 
@@ -263,7 +263,7 @@ Uma interface limpa, moderna e profissional que transmita confiança. O design d
 | Auth | Supabase Auth | Integrado, OAuth, JWT |
 | Realtime | Supabase Realtime | WebSocket nativo, integrado |
 | Storage | Supabase Storage | Fotos de perfil, documentos |
-| Automação | n8n Cloud | Workflows WhatsApp, integrações |
+| Automaçêo | n8n Cloud | Workflows WhatsApp, integrações |
 | WhatsApp | Cloud API (Meta) | Oficial, confiável |
 | Hosting | Vercel | Deploy automático, edge, preview |
 | Cache | Upstash Redis (opcional) | Rate limiting, sessões (se necessário) |
@@ -279,40 +279,40 @@ Uma interface limpa, moderna e profissional que transmita confiança. O design d
 
 ### 4.5 Additional Technical Assumptions
 
-- WhatsApp Business API via Meta Cloud API (não BSP terceirizado)
+- WhatsApp Business API via Meta Cloud API (nêo BSP terceirizado)
 - Mensagens WhatsApp template devem ser pré-aprovadas pela Meta
 - Sistema de filas (Supabase Edge Functions ou n8n) para webhooks
 - Logs estruturados para debugging e auditoria
 - Feature flags para rollout gradual de funcionalidades
 - CI/CD via GitHub Actions + Vercel
-- Ambiente de staging para testes antes de produção
+- Ambiente de staging para testes antes de produçêo
 
 ---
 
 ## 5. Epic List
 
-### Epic 1: Fundação e Autenticação
-Estabelecer infraestrutura do projeto, banco de dados, autenticação e estrutura base da aplicação.
+### Epic 1: Fundaçêo e Autenticaçêo
+Estabelecer infraestrutura do projeto, banco de dados, autenticaçêo e estrutura base da aplicaçêo.
 
 ### Epic 2: Módulo de Técnicos
-Implementar cadastro, perfil, dashboard e gestão de serviços para técnicos.
+Implementar cadastro, perfil, dashboard e gestêo de serviços para técnicos.
 
 ### Epic 3: Módulo de Clientes e Matching
-Implementar busca de técnicos, visualização de perfis e sistema de matching.
+Implementar busca de técnicos, visualizaçêo de perfis e sistema de matching.
 
 ### Epic 4: Ordens de Serviço
-Implementar ciclo completo de OS: criação, status, timeline e conclusão.
+Implementar ciclo completo de OS: criaçêo, status, timeline e conclusêo.
 
-### Epic 5: Integração WhatsApp
+### Epic 5: Integraçêo WhatsApp
 Implementar bot conversacional, orçamento automático e notificações via WhatsApp.
 
-### Epic 6: Avaliações e Gamificação
-Implementar sistema de avaliações, badges, rankings e reputação.
+### Epic 6: Avaliações e Gamificaçêo
+Implementar sistema de avaliações, badges, rankings e reputaçêo.
 
 ### Epic 7: Chat de Atendimento
 Implementar interface de chat para atendentes humanos.
 
-### Epic 8: Administração e Monetização
+### Epic 8: Administraçêo e Monetizaçêo
 Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 ---
@@ -321,9 +321,9 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 ---
 
-### Epic 1: Fundação e Autenticação
+### Epic 1: Fundaçêo e Autenticaçêo
 
-**Objetivo:** Estabelecer a base técnica do projeto com infraestrutura, banco de dados, autenticação e estrutura inicial da aplicação, entregando uma página de login funcional.
+**Objetivo:** Estabelecer a base técnica do projeto com infraestrutura, banco de dados, autenticaçêo e estrutura inicial da aplicaçêo, entregando uma página de login funcional.
 
 #### Story 1.1: Setup do Projeto e Infraestrutura
 
@@ -335,11 +335,11 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 1. Repositório Git inicializado com estrutura monorepo (Turborepo)
 2. Next.js 14+ configurado com App Router e TypeScript
 3. TailwindCSS e Shadcn/ui instalados e configurados
-4. Prisma configurado com conexão ao Supabase PostgreSQL
+4. Prisma configurado com conexêo ao Supabase PostgreSQL
 5. ESLint e Prettier configurados com regras do projeto
 6. Variáveis de ambiente configuradas (.env.example documentado)
 7. README com instruções de setup local
-8. Deploy inicial na Vercel funcionando (página "em construção")
+8. Deploy inicial na Vercel funcionando (página "em construçêo")
 
 #### Story 1.2: Schema do Banco de Dados
 
@@ -356,24 +356,24 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 6. Seed script com dados de exemplo para desenvolvimento
 7. Tipos TypeScript gerados automaticamente pelo Prisma
 
-#### Story 1.3: Autenticação e Autorização
+#### Story 1.3: Autenticaçêo e Autorizaçêo
 
 **Como** usuário,
 **Quero** fazer login de forma segura,
 **Para que** eu possa acessar minha área restrita.
 
 **Acceptance Criteria:**
-1. Integração com Supabase Auth configurada
+1. Integraçêo com Supabase Auth configurada
 2. Página de login com email/senha funcionando
-3. Página de registro com validação de campos
-4. Fluxo de recuperação de senha implementado
-5. Middleware de proteção de rotas autenticadas
+3. Página de registro com validaçêo de campos
+4. Fluxo de recuperaçêo de senha implementado
+5. Middleware de proteçêo de rotas autenticadas
 6. Roles definidos: cliente, tecnico, atendente, admin
-7. Contexto de autenticação disponível em toda aplicação
+7. Contexto de autenticaçêo disponível em toda aplicaçêo
 8. Logout funcionando corretamente
-9. Sessão persistida com refresh token
+9. Sessêo persistida com refresh token
 
-#### Story 1.4: Layout Base e Navegação
+#### Story 1.4: Layout Base e Navegaçêo
 
 **Como** usuário,
 **Quero** uma interface consistente e navegável,
@@ -381,7 +381,7 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 **Acceptance Criteria:**
 1. Layout base responsivo com header e sidebar
-2. Navegação condicional por role (técnico vê menu de técnico, admin vê menu admin)
+2. Navegaçêo condicional por role (técnico vê menu de técnico, admin vê menu admin)
 3. Componente de loading global
 4. Página 404 customizada
 5. Página de erro genérica
@@ -402,15 +402,15 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 **Para que** eu possa oferecer meus serviços.
 
 **Acceptance Criteria:**
-1. Formulário de cadastro multi-step: dados pessoais → especialidades → documentos → confirmação
+1. Formulário de cadastro multi-step: dados pessoais → especialidades → documentos → confirmaçêo
 2. Upload de foto de perfil
-3. Upload de documento (CPF/CNPJ) para validação
-4. Seleção de especialidades (checkboxes com opções predefinidas)
-5. Definição de área de atuação (CEP + raio ou bairros)
-6. Indicação se atende em domicílio
-7. Validação de campos obrigatórios
+3. Upload de documento (CPF/CNPJ) para validaçêo
+4. Seleçêo de especialidades (checkboxes com opções predefinidas)
+5. Definiçêo de área de atuaçêo (CEP + raio ou bairros)
+6. Indicaçêo se atende em domicílio
+7. Validaçêo de campos obrigatórios
 8. Perfil criado com status "pendente_aprovacao"
-9. Email de confirmação enviado
+9. Email de confirmaçêo enviado
 
 #### Story 2.2: Perfil Público do Técnico
 
@@ -420,12 +420,12 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 **Acceptance Criteria:**
 1. Página pública /tecnico/[slug] acessível sem login
-2. Exibição de: foto, nome, bio, especialidades, área de atuação
-3. Exibição de estatísticas: avaliação média, total de atendimentos, tempo na plataforma
+2. Exibiçêo de: foto, nome, bio, especialidades, área de atuaçêo
+3. Exibiçêo de estatísticas: avaliaçêo média, total de atendimentos, tempo na plataforma
 4. Lista de badges conquistados
-5. Avaliações recentes com paginação
+5. Avaliações recentes com paginaçêo
 6. Gráfico de especialidades por volume
-7. Botão "Solicitar Orçamento" (redireciona para WhatsApp ou formulário)
+7. Botêo "Solicitar Orçamento" (redireciona para WhatsApp ou formulário)
 8. SEO otimizado (meta tags, Open Graph)
 
 #### Story 2.3: Dashboard do Técnico
@@ -438,24 +438,24 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 1. Cards com KPIs: OS abertas, em andamento, concluídas (mês), faturamento (mês)
 2. Gráfico de faturamento dos últimos 6 meses
 3. Lista das últimas 5 OS com status
-4. Avaliação média com evolução
+4. Avaliaçêo média com evoluçêo
 5. Próximos agendamentos do dia
 6. Alertas/notificações pendentes
 7. Acesso rápido a ações: nova OS, ver perfil, configurações
 
-#### Story 2.4: Gestão de Serviços do Técnico
+#### Story 2.4: Gestêo de Serviços do Técnico
 
 **Como** técnico,
 **Quero** configurar os serviços que ofereço,
 **Para que** clientes vejam meus preços e especialidades.
 
 **Acceptance Criteria:**
-1. Lista de serviços do catálogo base disponíveis para ativação
+1. Lista de serviços do catálogo base disponíveis para ativaçêo
 2. Possibilidade de definir preço próprio (ou usar referência)
 3. Possibilidade de definir tempo estimado
 4. Ativar/desativar serviços individualmente
 5. Adicionar observações por serviço
-6. Ordenar serviços por prioridade de exibição
+6. Ordenar serviços por prioridade de exibiçêo
 7. Preview de como aparece no perfil público
 
 ---
@@ -467,32 +467,32 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 #### Story 3.1: Busca de Técnicos
 
 **Como** cliente,
-**Quero** buscar técnicos por especialidade e localização,
+**Quero** buscar técnicos por especialidade e localizaçêo,
 **Para que** eu encontre o profissional ideal.
 
 **Acceptance Criteria:**
-1. Página de busca com filtros: especialidade, localização (CEP/cidade), avaliação mínima
+1. Página de busca com filtros: especialidade, localizaçêo (CEP/cidade), avaliaçêo mínima
 2. Campo de busca por nome ou serviço
 3. Lista de resultados em cards com info resumida
-4. Ordenação por: relevância, avaliação, preço, distância
-5. Paginação ou infinite scroll
+4. Ordenaçêo por: relevância, avaliaçêo, preço, distância
+5. Paginaçêo ou infinite scroll
 6. Indicador de técnicos online/disponíveis
 7. Destaque visual para técnicos Premium/Pro
-8. Estado vazio quando não há resultados
+8. Estado vazio quando nêo há resultados
 
 #### Story 3.2: Sistema de Matching Inteligente
 
 **Como** cliente,
 **Quero** receber sugestões de técnicos adequados,
-**Para que** eu não precise buscar manualmente.
+**Para que** eu nêo precise buscar manualmente.
 
 **Acceptance Criteria:**
-1. Algoritmo considera: especialidade requerida, distância, avaliação, disponibilidade
+1. Algoritmo considera: especialidade requerida, distância, avaliaçêo, disponibilidade
 2. Peso adicional para técnicos Premium > Pro > Gratuito
 3. Retorna top 3 técnicos recomendados
 4. Endpoint /api/matching aceita: problema, marca, modelo, cep
 5. Cache de resultados por 5 minutos
-6. Fallback para busca manual se matching não encontrar
+6. Fallback para busca manual se matching nêo encontrar
 7. Log de matchings para análise posterior
 
 #### Story 3.3: Cadastro Simplificado de Cliente
@@ -503,7 +503,7 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 **Acceptance Criteria:**
 1. Cadastro com: nome, telefone (WhatsApp), email, CEP
-2. Validação de telefone brasileiro
+2. Validaçêo de telefone brasileiro
 3. Opt-in para marketing (checkbox)
 4. Termos de uso e privacidade com aceite obrigatório
 5. Login social opcional (Google)
@@ -514,9 +514,9 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 ### Epic 4: Ordens de Serviço
 
-**Objetivo:** Implementar o ciclo completo de Ordens de Serviço desde a criação até a entrega.
+**Objetivo:** Implementar o ciclo completo de Ordens de Serviço desde a criaçêo até a entrega.
 
-#### Story 4.1: Criação de Ordem de Serviço
+#### Story 4.1: Criaçêo de Ordem de Serviço
 
 **Como** técnico,
 **Quero** criar uma OS para um cliente,
@@ -524,16 +524,16 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 **Acceptance Criteria:**
 1. Formulário de nova OS: cliente (busca/cadastro), aparelho (marca/modelo/IMEI), defeito relatado
-2. Geração automática de número da OS (formato: RF-YYYYMMDD-XXXX)
+2. Geraçêo automática de número da OS (formato: RF-YYYYMMDD-XXXX)
 3. Status inicial: RECEBIDO
 4. Data de entrada automática
-5. Previsão de entrega (calculada ou manual)
+5. Previsêo de entrega (calculada ou manual)
 6. Observações internas
 7. Upload de fotos do aparelho (antes)
-8. Cliente notificado via WhatsApp sobre criação
+8. Cliente notificado via WhatsApp sobre criaçêo
 9. OS aparece no dashboard do técnico
 
-#### Story 4.2: Gestão de Status da OS
+#### Story 4.2: Gestêo de Status da OS
 
 **Como** técnico,
 **Quero** atualizar o status da OS,
@@ -541,11 +541,11 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 **Acceptance Criteria:**
 1. Fluxo de status: RECEBIDO → DIAGNOSTICO → ORCAMENTO_ENVIADO → APROVADO/RECUSADO → EM_REPARO → CONCLUIDO → ENTREGUE
-2. Botões de ação contextual para próximo status
+2. Botões de açêo contextual para próximo status
 3. Registro de histórico de mudanças (OS_EVENTOS)
 4. Timestamp de cada mudança
-5. Possibilidade de adicionar observação em cada mudança
-6. Notificação automática ao cliente em cada mudança de status
+5. Possibilidade de adicionar observaçêo em cada mudança
+6. Notificaçêo automática ao cliente em cada mudança de status
 7. Impedir retrocesso de status (exceto admin)
 
 #### Story 4.3: Tela de Detalhe da OS
@@ -561,9 +561,9 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 4. Timeline de eventos com datas
 5. Fotos antes/depois
 6. Valor orçado e valor final
-7. Botões de ação: atualizar status, editar, enviar mensagem
+7. Botões de açêo: atualizar status, editar, enviar mensagem
 8. Link para conversa WhatsApp do cliente
-9. Impressão de comprovante/recibo
+9. Impressêo de comprovante/recibo
 
 #### Story 4.4: Lista de OS do Técnico
 
@@ -574,7 +574,7 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 **Acceptance Criteria:**
 1. Tabela/lista com: número, cliente, aparelho, status, data entrada
 2. Filtros: status, período, busca por número/cliente
-3. Ordenação por data, status
+3. Ordenaçêo por data, status
 4. Indicadores visuais de prioridade (atrasadas em vermelho)
 5. Ações rápidas: ver detalhes, atualizar status
 6. Contador por status no topo
@@ -582,11 +582,11 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 ---
 
-### Epic 5: Integração WhatsApp
+### Epic 5: Integraçêo WhatsApp
 
 **Objetivo:** Implementar bot conversacional para atendimento automatizado, orçamento e notificações via WhatsApp.
 
-#### Story 5.1: Configuração do Webhook WhatsApp
+#### Story 5.1: Configuraçêo do Webhook WhatsApp
 
 **Como** sistema,
 **Quero** receber mensagens do WhatsApp,
@@ -594,10 +594,10 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 **Acceptance Criteria:**
 1. Webhook configurado no n8n para receber mensagens
-2. Validação de assinatura do webhook (segurança)
+2. Validaçêo de assinatura do webhook (segurança)
 3. Controle de idempotência (evitar processar mensagem duplicada)
-4. Normalização do telefone para E.164
-5. Identificação de cliente existente ou novo
+4. Normalizaçêo do telefone para E.164
+5. Identificaçêo de cliente existente ou novo
 6. Registro de todas mensagens recebidas no banco
 7. Log estruturado para debugging
 8. Tratamento de erros com retry
@@ -624,7 +624,7 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 **Para que** eu saiba o preço antes de ir à loja.
 
 **Acceptance Criteria:**
-1. Menu inicial com botão "Orçamento Rápido"
+1. Menu inicial com botêo "Orçamento Rápido"
 2. Bot pergunta marca (botões: Apple, Samsung, Xiaomi, Motorola, Outro)
 3. Bot pergunta modelo (lista ou campo livre)
 4. Bot pergunta problema (múltipla escolha)
@@ -640,32 +640,32 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 **Para que** eu saiba o status do meu aparelho.
 
 **Acceptance Criteria:**
-1. Menu inicial com botão "Acompanhar Conserto"
+1. Menu inicial com botêo "Acompanhar Conserto"
 2. Bot solicita número da OS ou usa telefone para buscar
-3. Exibe status atual com descrição amigável
-4. Exibe previsão de entrega
+3. Exibe status atual com descriçêo amigável
+4. Exibe previsêo de entrega
 5. Exibe valor (se aprovado)
-6. Botão para falar com técnico responsável
-7. Mensagem se não encontrar OS
+6. Botêo para falar com técnico responsável
+7. Mensagem se nêo encontrar OS
 
 #### Story 5.5: Notificações Automáticas
 
 **Como** cliente,
 **Quero** ser notificado sobre mudanças na minha OS,
-**Para que** eu não precise ficar consultando.
+**Para que** eu nêo precise ficar consultando.
 
 **Acceptance Criteria:**
 1. Template de mensagem para cada mudança de status
 2. Mensagens enviadas automaticamente via n8n
 3. Throttling para evitar spam (máx 1 msg a cada 5 min)
-4. Mensagem de conclusão com instrução de retirada
+4. Mensagem de conclusêo com instruçêo de retirada
 5. Mensagem de lembrete se OS concluída há 3+ dias sem retirada
 6. Log de todas notificações enviadas
 7. Tratamento de falha de envio com retry
 
 ---
 
-### Epic 6: Avaliações e Gamificação
+### Epic 6: Avaliações e Gamificaçêo
 
 **Objetivo:** Implementar sistema de avaliações, badges e rankings para incentivar qualidade.
 
@@ -676,14 +676,14 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 **Para que** outros clientes saibam da qualidade.
 
 **Acceptance Criteria:**
-1. Solicitação de avaliação enviada 24h após status ENTREGUE
-2. Avaliação: 1-5 estrelas + comentário opcional
-3. Avaliação via WhatsApp (botões) ou link web
-4. Apenas 1 avaliação por OS
-5. Avaliação não editável após envio
-6. Avaliação aparece no perfil do técnico
+1. Solicitaçêo de avaliaçêo enviada 24h após status ENTREGUE
+2. Avaliaçêo: 1-5 estrelas + comentário opcional
+3. Avaliaçêo via WhatsApp (botões) ou link web
+4. Apenas 1 avaliaçêo por OS
+5. Avaliaçêo nêo editável após envio
+6. Avaliaçêo aparece no perfil do técnico
 7. Média recalculada em tempo real
-8. Técnico notificado sobre nova avaliação
+8. Técnico notificado sobre nova avaliaçêo
 
 #### Story 6.2: Sistema de Badges
 
@@ -701,9 +701,9 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
    - "Resposta Rápida": tempo médio de resposta < 30min
    - "Especialista Apple": 20+ serviços Apple
    - "Especialista Samsung": 20+ serviços Samsung
-2. Verificação automática de critérios
-3. Concessão automática quando critério atingido
-4. Notificação ao técnico sobre nova badge
+2. Verificaçêo automática de critérios
+3. Concessêo automática quando critério atingido
+4. Notificaçêo ao técnico sobre nova badge
 5. Badges exibidos no perfil público
 6. Badges ordenados por relevância
 
@@ -716,11 +716,11 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 **Acceptance Criteria:**
 1. Ranking regional (por cidade/estado)
 2. Ranking por especialidade
-3. Fórmula: (avaliação * 0.5) + (atendimentos * 0.3) + (taxa conclusão * 0.2)
-4. Atualização diária
-5. Posição exibida no perfil do técnico ("Top 10 SP")
+3. Fórmula: (avaliaçêo * 0.5) + (atendimentos * 0.3) + (taxa conclusêo * 0.2)
+4. Atualizaçêo diária
+5. Posiçêo exibida no perfil do técnico ("Top 10 SP")
 6. Página pública de ranking com filtros
-7. Técnicos podem ocultar posição (opcional)
+7. Técnicos podem ocultar posiçêo (opcional)
 
 ---
 
@@ -741,8 +741,8 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 4. Tempo de espera visível
 5. Filtros: minhas conversas, aguardando, todas
 6. Busca por nome/telefone
-7. Contador de não lidas
-8. Atualização em tempo real (WebSocket)
+7. Contador de nêo lidas
+8. Atualizaçêo em tempo real (WebSocket)
 
 #### Story 7.2: Interface de Chat
 
@@ -756,9 +756,9 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 3. Suporte a envio de texto e imagens
 4. Indicador de digitando
 5. Status de entrega/leitura das mensagens
-6. Botão para devolver ao bot
+6. Botêo para devolver ao bot
 7. Templates de resposta rápida
-8. Menção a mensagens anteriores
+8. Mençêo a mensagens anteriores
 
 #### Story 7.3: Painel de Informações do Cliente
 
@@ -777,7 +777,7 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 ---
 
-### Epic 8: Administração e Monetização
+### Epic 8: Administraçêo e Monetizaçêo
 
 **Objetivo:** Implementar dashboard administrativo e sistema de planos/assinaturas.
 
@@ -790,13 +790,13 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 **Acceptance Criteria:**
 1. KPIs: total técnicos, técnicos ativos, total clientes, OS do mês, faturamento
 2. Gráfico de crescimento (usuários, OS, faturamento)
-3. Mapa de calor de atendimentos por região
-4. Lista de técnicos pendentes de aprovação
-5. Alertas de técnicos com avaliação baixa
+3. Mapa de calor de atendimentos por regiêo
+4. Lista de técnicos pendentes de aprovaçêo
+5. Alertas de técnicos com avaliaçêo baixa
 6. Conversas aguardando há muito tempo
 7. Filtro por período
 
-#### Story 8.2: Gestão de Técnicos (Admin)
+#### Story 8.2: Gestêo de Técnicos (Admin)
 
 **Como** administrador,
 **Quero** gerenciar os técnicos cadastrados,
@@ -820,8 +820,8 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 **Acceptance Criteria:**
 1. CRUD de categorias de serviço
-2. CRUD de serviços com: nome, descrição, preço mín/máx, tempo estimado
-3. Vinculação serviço ↔ marca/modelo
+2. CRUD de serviços com: nome, descriçêo, preço mín/máx, tempo estimado
+3. Vinculaçêo serviço ↔ marca/modelo
 4. Ativar/desativar serviços
 5. Histórico de alterações de preço
 6. Import/export CSV
@@ -835,12 +835,12 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 **Acceptance Criteria:**
 1. Planos definidos: Gratuito, Pro (R$79/mês), Premium (R$149/mês)
-2. Página de comparação de planos
-3. Integração com gateway de pagamento (Stripe ou similar)
+2. Página de comparaçêo de planos
+3. Integraçêo com gateway de pagamento (Stripe ou similar)
 4. Assinatura recorrente mensal
 5. Upgrade/downgrade de plano
 6. Cancelamento com período de carência
-7. Benefícios aplicados automaticamente (destaque, comissão)
+7. Benefícios aplicados automaticamente (destaque, comissêo)
 8. Relatório de assinaturas para admin
 
 #### Story 8.5: Relatórios Financeiros
@@ -853,7 +853,7 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 1. Relatório de faturamento por período
 2. Relatório de comissões a receber
 3. Relatório de assinaturas (MRR, churn)
-4. Relatório por técnico (faturamento, comissão)
+4. Relatório por técnico (faturamento, comissêo)
 5. Export para Excel/CSV
 6. Gráficos de tendência
 7. Comparativo com período anterior
@@ -862,7 +862,7 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 ## 7. Checklist Results Report
 
-*A ser preenchido após execução do pm-checklist*
+*A ser preenchido após execuçêo do pm-checklist*
 
 ---
 
@@ -870,7 +870,7 @@ Implementar dashboard admin, relatórios e sistema de planos/assinaturas.
 
 ### 8.1 UX Expert Prompt
 
-> Olá UX Expert! Preciso que você crie a especificação de UI detalhada para o RF360 - Marketplace de Técnicos de Eletrônica. O PRD está disponível em `docs/prd.md`. Foque inicialmente nas telas críticas: perfil do técnico, dashboard do técnico, fluxo de busca de técnicos e interface de chat. Use o design system com Shadcn/ui e TailwindCSS.
+> Olá UX Expert! Preciso que você crie a especificaçêo de UI detalhada para o RF360 - Marketplace de Técnicos de Eletrônica. O PRD está disponível em `docs/prd.md`. Foque inicialmente nas telas críticas: perfil do técnico, dashboard do técnico, fluxo de busca de técnicos e interface de chat. Use o design system com Shadcn/ui e TailwindCSS.
 
 ### 8.2 Architect Prompt
 

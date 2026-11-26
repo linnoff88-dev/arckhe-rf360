@@ -1,17 +1,17 @@
 # RF360 - Backlog Refinado e Priorizado
 
-**Versão:** 1.0
+**Versêo:** 1.0
 **Data:** 22/01/2026
 **Autor:** Sarah (Product Owner)
 **Status:** Aprovado para Desenvolvimento
 
 ---
 
-## 1. Visão Geral do Backlog
+## 1. Visêo Geral do Backlog
 
-### 1.1 Metodologia de Priorização
+### 1.1 Metodologia de Priorizaçêo
 
-A priorização segue o framework **MoSCoW** combinado com análise de dependências:
+A priorizaçêo segue o framework **MoSCoW** combinado com análise de dependências:
 
 - **Must Have (M):** Funcionalidades essenciais para o MVP funcionar
 - **Should Have (S):** Importantes mas MVP funciona sem elas
@@ -27,7 +27,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 | 1 | Trivial | Config, ajuste de UI |
 | 2 | Simples | CRUD básico |
 | 3 | Médio | Feature com lógica moderada |
-| 5 | Complexo | Integração, lógica de negócio |
+| 5 | Complexo | Integraçêo, lógica de negócio |
 | 8 | Muito Complexo | Múltiplas integrações |
 | 13 | Épico | Deve ser quebrado |
 
@@ -45,21 +45,21 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 
 ## 2. Roadmap de Sprints
 
-### Sprint 1: Fundação (20 pts)
+### Sprint 1: Fundaçêo (20 pts)
 - Story 1.1: Setup do Projeto (5 pts) - **MUST**
 - Story 1.2: Schema do Banco (5 pts) - **MUST**
-- Story 1.3: Autenticação (5 pts) - **MUST**
+- Story 1.3: Autenticaçêo (5 pts) - **MUST**
 - Story 1.4: Layout Base (5 pts) - **MUST**
 
 ### Sprint 2: Módulo Técnico Core (21 pts)
 - Story 2.1: Cadastro de Técnico (8 pts) - **MUST**
 - Story 2.2: Perfil Público (5 pts) - **MUST**
 - Story 2.3: Dashboard Técnico (5 pts) - **MUST**
-- Story 2.4: Gestão de Serviços (3 pts) - **SHOULD**
+- Story 2.4: Gestêo de Serviços (3 pts) - **SHOULD**
 
 ### Sprint 3: OS e Cliente (21 pts)
-- Story 4.1: Criação de OS (5 pts) - **MUST**
-- Story 4.2: Gestão de Status (5 pts) - **MUST**
+- Story 4.1: Criaçêo de OS (5 pts) - **MUST**
+- Story 4.2: Gestêo de Status (5 pts) - **MUST**
 - Story 4.3: Detalhe da OS (3 pts) - **MUST**
 - Story 4.4: Lista de OS (3 pts) - **MUST**
 - Story 3.3: Cadastro Cliente (5 pts) - **SHOULD**
@@ -76,9 +76,9 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 - Story 5.3: Orçamento Automático (5 pts) - **SHOULD**
 
 ### Sprint 6+: Pós-MVP
-- Epic 6: Avaliações e Gamificação
+- Epic 6: Avaliações e Gamificaçêo
 - Epic 7: Chat de Atendimento
-- Epic 8: Administração e Monetização
+- Epic 8: Administraçêo e Monetizaçêo
 
 ---
 
@@ -86,7 +86,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 
 ---
 
-### Epic 1: Fundação e Autenticação
+### Epic 1: Fundaçêo e Autenticaçêo
 
 **Prioridade:** 🔴 Crítica (Bloqueia tudo)
 **Total Story Points:** 20
@@ -113,7 +113,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 - [ ] AC1: Repositório Git com estrutura monorepo Turborepo
 - [ ] AC2: Next.js 14+ com App Router e TypeScript strict
 - [ ] AC3: TailwindCSS + Shadcn/ui instalados e tema configurado
-- [ ] AC4: Prisma com conexão Supabase PostgreSQL funcionando
+- [ ] AC4: Prisma com conexêo Supabase PostgreSQL funcionando
 - [ ] AC5: ESLint + Prettier com regras do projeto
 - [ ] AC6: `.env.example` documentado com todas variáveis
 - [ ] AC7: README com instruções de setup local
@@ -123,7 +123,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 - Todos os ACs passando
 - PR aprovado com code review
 - Deploy em staging funcionando
-- Documentação atualizada
+- Documentaçêo atualizada
 
 **Notas Técnicas:**
 - Usar `pnpm` como package manager
@@ -168,7 +168,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 
 ---
 
-#### Story 1.3: Autenticação e Autorização
+#### Story 1.3: Autenticaçêo e Autorizaçêo
 
 | Atributo | Valor |
 |----------|-------|
@@ -177,7 +177,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 | Story Points | 5 |
 | Sprint | 1 |
 | Dependências | RF360-002 |
-| Riscos | Integração Supabase Auth pode ter edge cases |
+| Riscos | Integraçêo Supabase Auth pode ter edge cases |
 
 **User Story:**
 > Como usuário, quero fazer login de forma segura, para que eu possa acessar minha área restrita.
@@ -185,19 +185,19 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 **Acceptance Criteria:**
 
 - [ ] AC1: Supabase Auth configurado com email/senha
-- [ ] AC2: Página `/login` funcional com validação
+- [ ] AC2: Página `/login` funcional com validaçêo
 - [ ] AC3: Página `/register` com campos: nome, email, senha, role
 - [ ] AC4: Página `/forgot-password` funcional
 - [ ] AC5: Middleware protegendo rotas `/dashboard/*`, `/admin/*`
 - [ ] AC6: Roles funcionando: `cliente`, `tecnico`, `atendente`, `admin`
 - [ ] AC7: Hook `useAuth()` disponível globalmente
-- [ ] AC8: Logout limpando sessão corretamente
-- [ ] AC9: Refresh token funcionando (sessão persiste)
+- [ ] AC8: Logout limpando sessêo corretamente
+- [ ] AC9: Refresh token funcionando (sessêo persiste)
 
 **Definition of Done:**
 - Fluxo completo testado manualmente
 - Testes E2E para login/logout
-- Segurança revisada (sem exposição de tokens)
+- Segurança revisada (sem exposiçêo de tokens)
 
 **Notas Técnicas:**
 - Usar Supabase `@supabase/auth-helpers-nextjs`
@@ -206,7 +206,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 
 ---
 
-#### Story 1.4: Layout Base e Navegação
+#### Story 1.4: Layout Base e Navegaçêo
 
 | Atributo | Valor |
 |----------|-------|
@@ -223,7 +223,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 **Acceptance Criteria:**
 
 - [ ] AC1: Layout com header (logo, user menu) e sidebar colapsável
-- [ ] AC2: Sidebar com navegação condicional por role
+- [ ] AC2: Sidebar com navegaçêo condicional por role
 - [ ] AC3: Componente `<Loading />` global com spinner
 - [ ] AC4: Página `/404` customizada com design system
 - [ ] AC5: Página `/error` para erros genéricos
@@ -233,13 +233,13 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 
 **Definition of Done:**
 - Layout responsivo testado em mobile/tablet/desktop
-- Navegação funcionando para todas as roles
+- Navegaçêo funcionando para todas as roles
 - Componentes documentados no Storybook (opcional)
 
 **Notas Técnicas:**
 - Usar Shadcn/ui `<Sidebar>`, `<Sheet>` para mobile
 - Zustand para estado de sidebar collapsed
-- Implementar `<RoleGuard>` para proteção visual
+- Implementar `<RoleGuard>` para proteçêo visual
 
 ---
 
@@ -267,15 +267,15 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 
 **Acceptance Criteria:**
 
-- [ ] AC1: Formulário multi-step com 4 etapas: Dados → Especialidades → Documentos → Confirmação
+- [ ] AC1: Formulário multi-step com 4 etapas: Dados → Especialidades → Documentos → Confirmaçêo
 - [ ] AC2: Upload de foto de perfil (max 2MB, jpg/png)
 - [ ] AC3: Upload de documento CPF/CNPJ (max 5MB, pdf/jpg)
-- [ ] AC4: Seleção múltipla de especialidades com checkboxes
-- [ ] AC5: Definição de área: CEP base + raio (5/10/15/20km) ou lista de bairros
+- [ ] AC4: Seleçêo múltipla de especialidades com checkboxes
+- [ ] AC5: Definiçêo de área: CEP base + raio (5/10/15/20km) ou lista de bairros
 - [ ] AC6: Toggle "Atendo em domicílio"
-- [ ] AC7: Validação de todos campos obrigatórios
+- [ ] AC7: Validaçêo de todos campos obrigatórios
 - [ ] AC8: Perfil criado com `status: PENDENTE_APROVACAO`
-- [ ] AC9: Email de confirmação enviado ao técnico
+- [ ] AC9: Email de confirmaçêo enviado ao técnico
 
 **Definition of Done:**
 - Fluxo completo funcional
@@ -283,7 +283,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 - Email disparando corretamente
 
 **Notas Técnicas:**
-- Usar React Hook Form + Zod para validação
+- Usar React Hook Form + Zod para validaçêo
 - Supabase Storage bucket `documentos` (privado) e `avatars` (público)
 - Componente stepper reutilizável
 
@@ -292,7 +292,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 2. [ ] Implementar step 1: Dados pessoais
 3. [ ] Implementar step 2: Especialidades
 4. [ ] Implementar step 3: Upload de documentos
-5. [ ] Implementar step 4: Revisão e confirmação
+5. [ ] Implementar step 4: Revisêo e confirmaçêo
 6. [ ] Configurar Supabase Storage
 7. [ ] Criar endpoint de cadastro
 8. [ ] Configurar envio de email
@@ -316,12 +316,12 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 **Acceptance Criteria:**
 
 - [ ] AC1: Rota pública `/tecnico/[slug]` acessível sem login
-- [ ] AC2: Exibir: foto, nome, bio, especialidades, área de atuação
-- [ ] AC3: Estatísticas: avaliação média, total atendimentos, tempo na plataforma
+- [ ] AC2: Exibir: foto, nome, bio, especialidades, área de atuaçêo
+- [ ] AC3: Estatísticas: avaliaçêo média, total atendimentos, tempo na plataforma
 - [ ] AC4: Lista de badges conquistados com ícones
-- [ ] AC5: Avaliações recentes (últimas 5) com paginação "ver mais"
-- [ ] AC6: Gráfico de pizza: distribuição de serviços por categoria
-- [ ] AC7: Botão CTA "Solicitar Orçamento" → link WhatsApp ou modal
+- [ ] AC5: Avaliações recentes (últimas 5) com paginaçêo "ver mais"
+- [ ] AC6: Gráfico de pizza: distribuiçêo de serviços por categoria
+- [ ] AC7: Botêo CTA "Solicitar Orçamento" → link WhatsApp ou modal
 - [ ] AC8: Meta tags SEO + Open Graph para compartilhamento
 
 **Definition of Done:**
@@ -332,7 +332,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 **Notas Técnicas:**
 - Usar `generateMetadata` do Next.js para SEO dinâmico
 - ISR com revalidate de 1 hora para performance
-- Fallback loading state durante geração
+- Fallback loading state durante geraçêo
 
 ---
 
@@ -355,7 +355,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 - [ ] AC1: Cards KPI: OS abertas, em andamento, concluídas (mês), faturamento (mês)
 - [ ] AC2: Gráfico de linha: faturamento últimos 6 meses
 - [ ] AC3: Lista das últimas 5 OS com status e link para detalhe
-- [ ] AC4: Card de avaliação média com ícone de tendência (↑↓)
+- [ ] AC4: Card de avaliaçêo média com ícone de tendência (↑↓)
 - [ ] AC5: Lista de próximos agendamentos do dia (se houver)
 - [ ] AC6: Contador de notificações/alertas pendentes
 - [ ] AC7: Quick actions: "Nova OS", "Ver Perfil", "Configurações"
@@ -372,7 +372,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 
 ---
 
-#### Story 2.4: Gestão de Serviços do Técnico
+#### Story 2.4: Gestêo de Serviços do Técnico
 
 | Atributo | Valor |
 |----------|-------|
@@ -392,7 +392,7 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 - [ ] AC2: Campo para preço personalizado (ou usar referência)
 - [ ] AC3: Campo para tempo estimado em horas
 - [ ] AC4: Campo de observações por serviço
-- [ ] AC5: Drag-and-drop para ordenar prioridade de exibição
+- [ ] AC5: Drag-and-drop para ordenar prioridade de exibiçêo
 - [ ] AC6: Preview de como aparece no perfil público
 
 **Definition of Done:**
@@ -425,18 +425,18 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 | Riscos | Performance de busca com muitos técnicos |
 
 **User Story:**
-> Como cliente, quero buscar técnicos por especialidade e localização, para que eu encontre o profissional ideal.
+> Como cliente, quero buscar técnicos por especialidade e localizaçêo, para que eu encontre o profissional ideal.
 
 **Acceptance Criteria:**
 
-- [ ] AC1: Página `/buscar` com filtros: especialidade, localização, avaliação mínima
+- [ ] AC1: Página `/buscar` com filtros: especialidade, localizaçêo, avaliaçêo mínima
 - [ ] AC2: Campo de busca por nome ou serviço
-- [ ] AC3: Resultados em cards com: foto, nome, avaliação, especialidades, distância
-- [ ] AC4: Ordenação: relevância, avaliação, preço, distância
-- [ ] AC5: Infinite scroll ou paginação
+- [ ] AC3: Resultados em cards com: foto, nome, avaliaçêo, especialidades, distância
+- [ ] AC4: Ordenaçêo: relevância, avaliaçêo, preço, distância
+- [ ] AC5: Infinite scroll ou paginaçêo
 - [ ] AC6: Badge "Online" para técnicos ativos
 - [ ] AC7: Destaque visual para técnicos Premium/Pro (borda dourada)
-- [ ] AC8: Estado vazio com sugestão de ajustar filtros
+- [ ] AC8: Estado vazio com sugestêo de ajustar filtros
 
 **Definition of Done:**
 - Busca retornando resultados em < 500ms
@@ -462,11 +462,11 @@ Story Points usando escala Fibonacci: 1, 2, 3, 5, 8, 13
 | Riscos | Algoritmo pode precisar ajustes com feedback |
 
 **User Story:**
-> Como cliente, quero receber sugestões de técnicos adequados, para que eu não precise buscar manualmente.
+> Como cliente, quero receber sugestões de técnicos adequados, para que eu nêo precise buscar manualmente.
 
 **Acceptance Criteria:**
 
-- [ ] AC1: Algoritmo considera: especialidade, distância, avaliação, disponibilidade
+- [ ] AC1: Algoritmo considera: especialidade, distância, avaliaçêo, disponibilidade
 - [ ] AC2: Peso para plano: Premium (1.5x) > Pro (1.2x) > Gratuito (1.0x)
 - [ ] AC3: Retorna top 3 técnicos ordenados por score
 - [ ] AC4: Endpoint `POST /api/matching` aceita: problema, marca, modelo, cep
@@ -495,7 +495,7 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 | Story Points | 5 |
 | Sprint | 3 |
 | Dependências | RF360-003 |
-| Riscos | Integração com WhatsApp para auto-cadastro |
+| Riscos | Integraçêo com WhatsApp para auto-cadastro |
 
 **User Story:**
 > Como cliente, quero me cadastrar rapidamente, para que eu possa acompanhar meus serviços.
@@ -503,7 +503,7 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 **Acceptance Criteria:**
 
 - [ ] AC1: Formulário com: nome, telefone (WhatsApp), email, CEP
-- [ ] AC2: Validação de telefone brasileiro (DDD + 9 dígitos)
+- [ ] AC2: Validaçêo de telefone brasileiro (DDD + 9 dígitos)
 - [ ] AC3: Checkbox opt-in marketing (default: false)
 - [ ] AC4: Link para termos de uso e privacidade com aceite obrigatório
 - [ ] AC5: Login social com Google (opcional)
@@ -512,7 +512,7 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 
 **Definition of Done:**
 - Cadastro web funcionando
-- Integração WhatsApp criando cliente automaticamente
+- Integraçêo WhatsApp criando cliente automaticamente
 
 **Notas Técnicas:**
 - Normalizar telefone para E.164 (+55...)
@@ -528,7 +528,7 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 
 ---
 
-#### Story 4.1: Criação de Ordem de Serviço
+#### Story 4.1: Criaçêo de Ordem de Serviço
 
 | Atributo | Valor |
 |----------|-------|
@@ -537,7 +537,7 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 | Story Points | 5 |
 | Sprint | 3 |
 | Dependências | RF360-005, RF360-011 |
-| Riscos | Fluxo de notificação WhatsApp |
+| Riscos | Fluxo de notificaçêo WhatsApp |
 
 **User Story:**
 > Como técnico, quero criar uma OS para um cliente, para que eu possa registrar e acompanhar o serviço.
@@ -546,26 +546,26 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 
 - [ ] AC1: Formulário: cliente (busca/cadastro rápido), aparelho (marca/modelo/IMEI)
 - [ ] AC2: Campo: defeito relatado (texto livre)
-- [ ] AC3: Geração automática: número `RF-YYYYMMDD-XXXX`
+- [ ] AC3: Geraçêo automática: número `RF-YYYYMMDD-XXXX`
 - [ ] AC4: Status inicial: `RECEBIDO`, data entrada automática
-- [ ] AC5: Campo: previsão de entrega (date picker ou "X dias úteis")
-- [ ] AC6: Campo: observações internas (não visível ao cliente)
+- [ ] AC5: Campo: previsêo de entrega (date picker ou "X dias úteis")
+- [ ] AC6: Campo: observações internas (nêo visível ao cliente)
 - [ ] AC7: Upload de até 5 fotos do aparelho (estado inicial)
-- [ ] AC8: Notificação WhatsApp ao cliente após criação
+- [ ] AC8: Notificaçêo WhatsApp ao cliente após criaçêo
 - [ ] AC9: OS aparece no dashboard do técnico imediatamente
 
 **Definition of Done:**
 - OS sendo criada e persistida
-- Notificação WhatsApp chegando
+- Notificaçêo WhatsApp chegando
 - Fotos sendo salvas
 
 **Notas Técnicas:**
-- Trigger n8n para notificação WhatsApp
+- Trigger n8n para notificaçêo WhatsApp
 - Supabase Storage bucket `os-fotos`
 
 ---
 
-#### Story 4.2: Gestão de Status da OS
+#### Story 4.2: Gestêo de Status da OS
 
 | Atributo | Valor |
 |----------|-------|
@@ -582,10 +582,10 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 **Acceptance Criteria:**
 
 - [ ] AC1: Fluxo: RECEBIDO → DIAGNOSTICO → ORCAMENTO_ENVIADO → APROVADO/RECUSADO → EM_REPARO → CONCLUIDO → ENTREGUE
-- [ ] AC2: Botões de ação contextual mostrando apenas próximo status válido
-- [ ] AC3: Registro em tabela `OrdemServicoEvento` com: status, timestamp, usuário, observação
-- [ ] AC4: Campo opcional de observação em cada mudança
-- [ ] AC5: Notificação automática ao cliente em cada mudança
+- [ ] AC2: Botões de açêo contextual mostrando apenas próximo status válido
+- [ ] AC3: Registro em tabela `OrdemServicoEvento` com: status, timestamp, usuário, observaçêo
+- [ ] AC4: Campo opcional de observaçêo em cada mudança
+- [ ] AC5: Notificaçêo automática ao cliente em cada mudança
 - [ ] AC6: Impedir retrocesso de status (exceto admin com justificativa)
 - [ ] AC7: Status `RECUSADO` permite fluxo alternativo → `DEVOLVIDO`
 
@@ -617,13 +617,13 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 **Acceptance Criteria:**
 
 - [ ] AC1: Header: número OS, status atual (badge colorido), nome cliente
-- [ ] AC2: Seção Aparelho: marca, modelo, IMEI, cor
-- [ ] AC3: Seção Defeito: relatado (cliente) + encontrado (técnico, editável)
+- [ ] AC2: Seçêo Aparelho: marca, modelo, IMEI, cor
+- [ ] AC3: Seçêo Defeito: relatado (cliente) + encontrado (técnico, editável)
 - [ ] AC4: Timeline vertical de eventos com datas e observações
 - [ ] AC5: Galeria de fotos antes/depois com lightbox
-- [ ] AC6: Seção Valores: orçado, aprovado, final, desconto
+- [ ] AC6: Seçêo Valores: orçado, aprovado, final, desconto
 - [ ] AC7: Botões: atualizar status, editar OS, enviar mensagem WhatsApp
-- [ ] AC8: Botão: imprimir comprovante/recibo (PDF)
+- [ ] AC8: Botêo: imprimir comprovante/recibo (PDF)
 
 **Definition of Done:**
 - Todas informações exibidas corretamente
@@ -631,7 +631,7 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 - PDF gerando corretamente
 
 **Notas Técnicas:**
-- Usar `@react-pdf/renderer` para geração de PDF
+- Usar `@react-pdf/renderer` para geraçêo de PDF
 - Timeline com componente vertical do Shadcn
 
 ---
@@ -654,11 +654,11 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 
 - [ ] AC1: Tabela com colunas: número, cliente, aparelho, status, data entrada
 - [ ] AC2: Filtros: status (multi-select), período (date range), busca texto
-- [ ] AC3: Ordenação clicando no header da coluna
-- [ ] AC4: Linha em vermelho se atrasada (passou previsão)
+- [ ] AC3: Ordenaçêo clicando no header da coluna
+- [ ] AC4: Linha em vermelho se atrasada (passou previsêo)
 - [ ] AC5: Ações rápidas na linha: ver detalhes, atualizar status
 - [ ] AC6: Contadores por status no topo (tabs ou badges)
-- [ ] AC7: Paginação com 20 itens por página
+- [ ] AC7: Paginaçêo com 20 itens por página
 
 **Definition of Done:**
 - Lista carregando performaticamente
@@ -671,7 +671,7 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 
 ---
 
-### Epic 5: Integração WhatsApp
+### Epic 5: Integraçêo WhatsApp
 
 **Prioridade:** 🔴 Crítica
 **Total Story Points:** 23
@@ -679,7 +679,7 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 
 ---
 
-#### Story 5.1: Configuração do Webhook WhatsApp
+#### Story 5.1: Configuraçêo do Webhook WhatsApp
 
 | Atributo | Valor |
 |----------|-------|
@@ -688,7 +688,7 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 | Story Points | 5 |
 | Sprint | 4 |
 | Dependências | RF360-002 |
-| Riscos | Configuração Meta pode ser burocrática |
+| Riscos | Configuraçêo Meta pode ser burocrática |
 
 **User Story:**
 > Como sistema, quero receber mensagens do WhatsApp, para que eu possa processá-las automaticamente.
@@ -696,10 +696,10 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 **Acceptance Criteria:**
 
 - [ ] AC1: Webhook n8n configurado e recebendo mensagens
-- [ ] AC2: Validação de assinatura X-Hub-Signature-256
+- [ ] AC2: Validaçêo de assinatura X-Hub-Signature-256
 - [ ] AC3: Controle de idempotência por `message_id`
-- [ ] AC4: Normalização de telefone para E.164
-- [ ] AC5: Lookup de cliente existente ou criação de novo
+- [ ] AC4: Normalizaçêo de telefone para E.164
+- [ ] AC5: Lookup de cliente existente ou criaçêo de novo
 - [ ] AC6: Registro de mensagem na tabela `Mensagem`
 - [ ] AC7: Logs estruturados (JSON) para debugging
 - [ ] AC8: Retry automático em caso de falha (3 tentativas)
@@ -742,7 +742,7 @@ score = (avaliacao * 0.4) + (proximidade * 0.3) + (disponibilidade * 0.2) + (pla
 **Definition of Done:**
 - FSM funcionando para todos estados
 - Timeout implementado
-- Escalação funcionando
+- Escalaçêo funcionando
 
 **Notas Técnicas:**
 ```
@@ -771,7 +771,7 @@ Conversa.contexto = {
 
 **Acceptance Criteria:**
 
-- [ ] AC1: Menu com botão "💰 Orçamento Rápido"
+- [ ] AC1: Menu com botêo "💰 Orçamento Rápido"
 - [ ] AC2: Bot pergunta marca com botões interativos
 - [ ] AC3: Bot pergunta modelo (lista ou texto livre)
 - [ ] AC4: Bot pergunta problema (múltipla escolha)
@@ -787,7 +787,7 @@ Conversa.contexto = {
 
 **Notas Técnicas:**
 - Usar interactive list messages do WhatsApp
-- Fallback para texto se modelo não encontrado
+- Fallback para texto se modelo nêo encontrado
 
 ---
 
@@ -807,13 +807,13 @@ Conversa.contexto = {
 
 **Acceptance Criteria:**
 
-- [ ] AC1: Menu com botão "📱 Acompanhar Conserto"
+- [ ] AC1: Menu com botêo "📱 Acompanhar Conserto"
 - [ ] AC2: Bot solicita número da OS ou busca automática por telefone
-- [ ] AC3: Exibe status atual com descrição amigável (ex: "Em reparo - seu aparelho está sendo consertado")
-- [ ] AC4: Exibe previsão de entrega
+- [ ] AC3: Exibe status atual com descriçêo amigável (ex: "Em reparo - seu aparelho está sendo consertado")
+- [ ] AC4: Exibe previsêo de entrega
 - [ ] AC5: Exibe valor aprovado (se houver)
-- [ ] AC6: Botão "💬 Falar com técnico"
-- [ ] AC7: Mensagem amigável se não encontrar OS
+- [ ] AC6: Botêo "💬 Falar com técnico"
+- [ ] AC7: Mensagem amigável se nêo encontrar OS
 
 **Definition of Done:**
 - Consulta funcionando por número e por telefone
@@ -830,17 +830,17 @@ Conversa.contexto = {
 | Story Points | 5 |
 | Sprint | 4 |
 | Dependências | RF360-016, RF360-013 |
-| Riscos | Templates precisam aprovação da Meta |
+| Riscos | Templates precisam aprovaçêo da Meta |
 
 **User Story:**
-> Como cliente, quero ser notificado sobre mudanças na minha OS, para que eu não precise ficar consultando.
+> Como cliente, quero ser notificado sobre mudanças na minha OS, para que eu nêo precise ficar consultando.
 
 **Acceptance Criteria:**
 
 - [ ] AC1: Templates de mensagem para cada status (pré-aprovados Meta)
 - [ ] AC2: Disparo automático via n8n quando status muda
 - [ ] AC3: Throttling: máximo 1 mensagem a cada 5 minutos por cliente
-- [ ] AC4: Mensagem de conclusão com endereço para retirada
+- [ ] AC4: Mensagem de conclusêo com endereço para retirada
 - [ ] AC5: Lembrete automático se CONCLUIDO há 3+ dias sem retirada
 - [ ] AC6: Log de todas notificações enviadas
 - [ ] AC7: Retry em caso de falha (3x com backoff)
@@ -856,7 +856,7 @@ Conversa.contexto = {
 
 ---
 
-### Epic 6: Avaliações e Gamificação
+### Epic 6: Avaliações e Gamificaçêo
 
 **Prioridade:** 🟡 Alta (Pós-MVP)
 **Total Story Points:** 16
@@ -879,14 +879,14 @@ Conversa.contexto = {
 
 **Acceptance Criteria:**
 
-- [ ] AC1: Solicitação enviada 24h após status ENTREGUE
-- [ ] AC2: Avaliação 1-5 estrelas + comentário opcional
+- [ ] AC1: Solicitaçêo enviada 24h após status ENTREGUE
+- [ ] AC2: Avaliaçêo 1-5 estrelas + comentário opcional
 - [ ] AC3: Via WhatsApp (botões) ou link web
-- [ ] AC4: Apenas 1 avaliação por OS
+- [ ] AC4: Apenas 1 avaliaçêo por OS
 - [ ] AC5: Imutável após envio
 - [ ] AC6: Aparece no perfil do técnico
 - [ ] AC7: Média recalculada em tempo real
-- [ ] AC8: Técnico notificado sobre nova avaliação
+- [ ] AC8: Técnico notificado sobre nova avaliaçêo
 
 ---
 
@@ -906,11 +906,11 @@ Conversa.contexto = {
 **Acceptance Criteria:**
 
 - [ ] AC1: Badges definidos: Novato, Confiável, Expert, Mestre, 5 Estrelas, Resposta Rápida, Especialista Apple/Samsung
-- [ ] AC2: Verificação automática de critérios (cron job)
-- [ ] AC3: Concessão automática
-- [ ] AC4: Notificação ao técnico
-- [ ] AC5: Exibição no perfil público
-- [ ] AC6: Ordenação por relevância
+- [ ] AC2: Verificaçêo automática de critérios (cron job)
+- [ ] AC3: Concessêo automática
+- [ ] AC4: Notificaçêo ao técnico
+- [ ] AC5: Exibiçêo no perfil público
+- [ ] AC6: Ordenaçêo por relevância
 
 ---
 
@@ -932,10 +932,10 @@ Conversa.contexto = {
 - [ ] AC1: Ranking regional (cidade/estado)
 - [ ] AC2: Ranking por especialidade
 - [ ] AC3: Fórmula documentada
-- [ ] AC4: Atualização diária (cron)
-- [ ] AC5: Posição no perfil ("Top 10 SP")
+- [ ] AC4: Atualizaçêo diária (cron)
+- [ ] AC5: Posiçêo no perfil ("Top 10 SP")
 - [ ] AC6: Página pública de ranking
-- [ ] AC7: Opção de ocultar posição
+- [ ] AC7: Opçêo de ocultar posiçêo
 
 ---
 
@@ -983,7 +983,7 @@ Conversa.contexto = {
 
 ---
 
-### Epic 8: Administração e Monetização
+### Epic 8: Administraçêo e Monetizaçêo
 
 **Prioridade:** 🟢 Média (Pós-MVP)
 **Total Story Points:** 26
@@ -1003,7 +1003,7 @@ Conversa.contexto = {
 
 ---
 
-#### Story 8.2: Gestão de Técnicos (Admin)
+#### Story 8.2: Gestêo de Técnicos (Admin)
 
 | Atributo | Valor |
 |----------|-------|
@@ -1065,8 +1065,8 @@ RF360-001 (Setup)
                             ├── RF360-005 (Cadastro Técnico)
                             │       ├── RF360-006 (Perfil Público)
                             │       ├── RF360-007 (Dashboard Técnico)
-                            │       ├── RF360-008 (Gestão Serviços)
-                            │       └── RF360-012 (Criação OS)
+                            │       ├── RF360-008 (Gestêo Serviços)
+                            │       └── RF360-012 (Criaçêo OS)
                             │               ├── RF360-013 (Status OS)
                             │               │       ├── RF360-014 (Detalhe OS)
                             │               │       └── RF360-020 (Notificações)
@@ -1107,24 +1107,24 @@ Uma Story está concluída quando:
 - [ ] Todos os Acceptance Criteria atendidos
 - [ ] Code review aprovado (mínimo 1 reviewer)
 - [ ] Testes unitários escritos (cobertura > 70% para código crítico)
-- [ ] Testes de integração passando
+- [ ] Testes de integraçêo passando
 - [ ] Sem erros de lint ou TypeScript
-- [ ] Build de produção funcionando
+- [ ] Build de produçêo funcionando
 - [ ] Deploy em staging sem erros
-- [ ] Documentação atualizada (quando aplicável)
+- [ ] Documentaçêo atualizada (quando aplicável)
 - [ ] Demo para PO aprovada
 
 ---
 
 ## 7. Riscos e Mitigações
 
-| Risco | Probabilidade | Impacto | Mitigação |
+| Risco | Probabilidade | Impacto | Mitigaçêo |
 |-------|---------------|---------|-----------|
-| Aprovação de templates WhatsApp demorada | Alta | Alto | Iniciar processo de aprovação na Sprint 1 |
-| Complexidade da integração Supabase Auth | Média | Médio | Spike técnico na Sprint 1 |
+| Aprovaçêo de templates WhatsApp demorada | Alta | Alto | Iniciar processo de aprovaçêo na Sprint 1 |
+| Complexidade da integraçêo Supabase Auth | Média | Médio | Spike técnico na Sprint 1 |
 | Performance de busca com crescimento | Baixa | Médio | Índices desde o início, monitoramento |
-| Algoritmo de matching não relevante | Média | Médio | A/B testing, feedback loop |
-| Escopo de MVP muito grande | Média | Alto | Priorização MoSCoW rigorosa |
+| Algoritmo de matching nêo relevante | Média | Médio | A/B testing, feedback loop |
+| Escopo de MVP muito grande | Média | Alto | Priorizaçêo MoSCoW rigorosa |
 
 ---
 
@@ -1133,8 +1133,8 @@ Uma Story está concluída quando:
 | Métrica | Target | Como Medir |
 |---------|--------|------------|
 | Técnicos cadastrados | 50 | Count na tabela |
-| OS criadas/mês | 200 | Agregação mensal |
-| Taxa de conversão WhatsApp | 30% | Orçamentos → OS |
+| OS criadas/mês | 200 | Agregaçêo mensal |
+| Taxa de conversêo WhatsApp | 30% | Orçamentos → OS |
 | NPS técnicos | > 40 | Survey mensal |
 | Tempo médio de atendimento | < 72h | Média RECEBIDO → ENTREGUE |
 | Uptime | 99.5% | Monitoramento |
@@ -1143,9 +1143,9 @@ Uma Story está concluída quando:
 
 ## Changelog
 
-| Data | Versão | Descrição | Autor |
+| Data | Versêo | Descriçêo | Autor |
 |------|--------|-----------|-------|
-| 22/01/2026 | 1.0 | Criação do backlog refinado | Sarah (PO) |
+| 22/01/2026 | 1.0 | Criaçêo do backlog refinado | Sarah (PO) |
 
 ---
 

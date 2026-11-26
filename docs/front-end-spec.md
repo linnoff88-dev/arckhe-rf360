@@ -1,15 +1,15 @@
 # RF360 - Frontend Specification
 
-**Versão:** 1.0
+**Versêo:** 1.0
 **Data:** 22/01/2026
 **Autor:** UX Expert
-**Status:** Draft para Revisão
+**Status:** Draft para Revisêo
 
 ---
 
 ## 1. Overview
 
-Este documento define a especificação de interface do usuário para o RF360 - Marketplace de Técnicos de Eletrônica. Inclui wireframes, componentes, fluxos de navegação e guidelines de design.
+Este documento define a especificaçêo de interface do usuário para o RF360 - Marketplace de Técnicos de Eletrônica. Inclui wireframes, componentes, fluxos de navegaçêo e guidelines de design.
 
 ### 1.1 Design System
 
@@ -190,7 +190,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │ │ ┌────┐ Carlos Silva      ⭐ 4.9    │            │
 │ │ │    │ Especialista               │            │
 │ │ │ 📷 │ 342 atendimentos           │            │
-│ │ │    │ 📍 São Paulo - SP          │            │
+│ │ │    │ 📍 Sêo Paulo - SP          │            │
 │ │ └────┘ [PRO] [⚡ Rápido]          │            │
 │ │                                     │            │
 │ │ [Troca Tela] [Bateria] [Placa]     │            │
@@ -305,7 +305,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │    │ │  🔵 Continuar com Google        │ │         │
 │    │ └─────────────────────────────────┘ │         │
 │    │                                     │         │
-│    │    Não tem conta? Cadastre-se       │         │
+│    │    Nêo tem conta? Cadastre-se       │         │
 │    └─────────────────────────────────────┘         │
 │                                                     │
 └─────────────────────────────────────────────────────┘
@@ -337,7 +337,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │            │  ┌────────────────────┐ ┌────────────────────┐   │
 │            │  │ FATURAMENTO        │ │ AGENDAMENTOS HOJE  │   │
 │            │  │    ▄               │ │ 09:00 Maria - Orç. │   │
-│            │  │  ▄ █ ▄             │ │ 14:00 João - Ret.  │   │
+│            │  │  ▄ █ ▄             │ │ 14:00 Joêo - Ret.  │   │
 │            │  │▄ █ █ █ ▄           │ │ 16:00 Ana - Ent.   │   │
 │            │  │R$ 12.450           │ │                    │   │
 │            │  └────────────────────┘ └────────────────────┘   │
@@ -366,7 +366,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │            │  │ # Número    │ Cliente  │ Aparelho │ Status  │ │
 │            │  │─────────────────────────────────────────────│ │
 │            │  │ RF-0001     │ Maria S. │ iPhone 13│RECEBIDO │ │
-│            │  │ RF-0002     │ João P.  │ Samsung  │EM REPARO│ │
+│            │  │ RF-0002     │ Joêo P.  │ Samsung  │EM REPARO│ │
 │            │  │ RF-0003     │ Ana C.   │ Xiaomi   │CONCLUÍDO│ │
 │            │  │ RF-0004     │ Pedro L. │ iPhone 14│ENTREGUE │ │
 │            │  │ RF-0005     │ Carla M. │ Moto G   │DIAGNÓST.│ │
@@ -397,7 +397,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │            │  │─────────────────────────────────────────────│ │
 │            │  │                                             │ │
 │            │  │ DEFEITO RELATADO                            │ │
-│            │  │ Tela quebrada, touch não funciona           │ │
+│            │  │ Tela quebrada, touch nêo funciona           │ │
 │            │  │                                             │ │
 │            │  │ DEFEITO ENCONTRADO                          │ │
 │            │  │ Display LCD danificado, necessita troca     │ │
@@ -408,7 +408,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │            │  │ Orçado: R$ 350,00    Final: R$ 380,00      │ │
 │            │  │                                             │ │
 │            │  │ DATAS                                       │ │
-│            │  │ Entrada: 22/01   Previsão: 23/01           │ │
+│            │  │ Entrada: 22/01   Previsêo: 23/01           │ │
 │            │  │                                             │ │
 │            │  └─────────────────────────────────────────────┘ │
 │            │                                                   │
@@ -492,7 +492,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │  │  ┌────────┐   CARLOS SILVA                    🏆 TOP 10    ││
 │  │  │        │   Técnico Especialista                         ││
 │  │  │  📷    │   ─────────────────────────────────────────    ││
-│  │  │        │   ⭐ 4.9 (127 avaliações)   📍 São Paulo - SP  ││
+│  │  │        │   ⭐ 4.9 (127 avaliações)   📍 Sêo Paulo - SP  ││
 │  │  │        │   ✅ 342 atendimentos       📅 Desde Mar/2024  ││
 │  │  └────────┘                                                 ││
 │  │                                                             ││
@@ -507,16 +507,16 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │  │                                                            │ │
 │  │ Troca de Tela     ████████████████████  89 serviços       │ │
 │  │ Bateria           ██████████████░░░░░░  52 serviços       │ │
-│  │ Placa-mãe         ██████████░░░░░░░░░░  34 serviços       │ │
+│  │ Placa-mêe         ██████████░░░░░░░░░░  34 serviços       │ │
 │  │ Conector          ██████░░░░░░░░░░░░░░  21 serviços       │ │
 │  │                                                            │ │
 │  └────────────────────────────────────────────────────────────┘ │
 │                                                                 │
 │  ┌────────────────────────────────────────────────────────────┐ │
-│  │ 📍 ÁREA DE ATUAÇÃO                                         │ │
+│  │ 📍 ÁREA DE ATUAÇêO                                         │ │
 │  │                                                            │ │
 │  │ • Atende em domicílio: Sim (até 15km)                      │ │
-│  │ • Loja física: Rua Augusta, 1234 - Consolação              │ │
+│  │ • Loja física: Rua Augusta, 1234 - Consolaçêo              │ │
 │  │ • Horário: Seg-Sex 9h-18h | Sáb 9h-13h                     │ │
 │  │                                                            │ │
 │  └────────────────────────────────────────────────────────────┘ │
@@ -528,7 +528,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │  │ Maria S. - há 2 dias                                       │ │
 │  │                                                            │ │
 │  │ ⭐⭐⭐⭐⭐ "Muito profissional, recomendo!"                 │ │
-│  │ João P. - há 5 dias                                        │ │
+│  │ Joêo P. - há 5 dias                                        │ │
 │  │                                                            │ │
 │  │ ⭐⭐⭐⭐☆ "Bom serviço, só demorou um pouco mais"          │ │
 │  │ Ana C. - há 1 semana                                       │ │
@@ -558,7 +558,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │ │  há 2min│││   🤖 Olá Maria! Entendi que você está         │
 │ └─────────┘││      com problema na tela. Posso ajudar!       │
 │ ┌─────────┐││                                        14:32     │
-│ │🟡 João  │││                                                   │
+│ │🟡 Joêo  │││                                                   │
 │ │  bot    │││   👤 Quero falar com alguém                     │
 │ └─────────┘││                                        14:35     │
 │            ││                                                   │
@@ -598,9 +598,9 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │            │  └─────────┘ └─────────┘ └─────────┘ └─────────┘ │
 │            │                                                   │
 │            │  ┌─────────────────────────────────────────────┐ │
-│            │  │ TÉCNICOS PENDENTES DE APROVAÇÃO             │ │
+│            │  │ TÉCNICOS PENDENTES DE APROVAÇêO             │ │
 │            │  │─────────────────────────────────────────────│ │
-│            │  │ Carlos M.  │ São Paulo │ 22/01 │ [Ver] [✓][X]│ │
+│            │  │ Carlos M.  │ Sêo Paulo │ 22/01 │ [Ver] [✓][X]│ │
 │            │  │ Ana S.     │ Rio       │ 21/01 │ [Ver] [✓][X]│ │
 │            │  │ Pedro L.   │ Curitiba  │ 20/01 │ [Ver] [✓][X]│ │
 │            │  └─────────────────────────────────────────────┘ │
@@ -609,7 +609,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │            │  │ CRESCIMENTO        │ │ TOP TÉCNICOS       │   │
 │            │  │    ▄               │ │ 1. Carlos S. ⭐4.9 │   │
 │            │  │  ▄ █ ▄             │ │ 2. Maria L.  ⭐4.8 │   │
-│            │  │▄ █ █ █ ▄           │ │ 3. João P.   ⭐4.8 │   │
+│            │  │▄ █ █ █ ▄           │ │ 3. Joêo P.   ⭐4.8 │   │
 │            │  │ Usuários/Mês       │ │                    │   │
 │            │  └────────────────────┘ └────────────────────┘   │
 └────────────┴───────────────────────────────────────────────────┘
@@ -671,7 +671,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │ └──────────────────┘ │
 │ ┌──────────────────┐ │
 │ │ RF-0002 [REPARO] │ │
-│ │ João P.          │ │
+│ │ Joêo P.          │ │
 │ │ Samsung - Bat.   │ │
 │ │ 21/01    R$ 150  │ │
 │ └──────────────────┘ │
@@ -703,7 +703,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │                                         │
 │ Somos uma plataforma que conecta        │
 │ você aos melhores técnicos de           │
-│ celular da sua região.                  │
+│ celular da sua regiêo.                  │
 │                                         │
 │ O que você precisa hoje?                │
 │                                         │
@@ -773,7 +773,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 
 ```
 ┌─────────────────────────────────────────┐
-│ 🔔 Atualização da sua OS                │
+│ 🔔 Atualizaçêo da sua OS                │
 │                                         │
 │ 📋 OS: RF-20260122-0001                │
 │ 📱 iPhone 13                            │
@@ -788,7 +788,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 │ 💵 Valor Final: R$ 380,00              │
 │                                         │
 │ 📍 Retirada:                            │
-│ Rua Augusta, 1234 - Consolação          │
+│ Rua Augusta, 1234 - Consolaçêo          │
 │ Seg-Sex 9h-18h | Sáb 9h-13h            │
 │                                         │
 │ ┌─────────────────────────────────────┐ │
@@ -797,7 +797,7 @@ Este documento define a especificação de interface do usuário para o RF360 - 
 └─────────────────────────────────────────┘
 ```
 
-### 6.5 Avaliação
+### 6.5 Avaliaçêo
 
 ```
 ┌─────────────────────────────────────────┐
@@ -867,7 +867,7 @@ animation: fadeIn 200ms ease, slideUp 200ms ease;
 - Labels em todos os campos de formulário
 - Alt text em todas as imagens
 - ARIA labels onde necessário
-- Skip links para navegação
+- Skip links para navegaçêo
 
 ### 8.2 Focus Management
 

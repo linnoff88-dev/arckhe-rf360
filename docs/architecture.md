@@ -1,9 +1,9 @@
 # RF360 - Fullstack Architecture Document
 
-**Versão:** 1.0
+**Versêo:** 1.0
 **Data:** 22/01/2026
 **Autor:** Winston (Architect)
-**Status:** Draft para Revisão
+**Status:** Draft para Revisêo
 
 ---
 
@@ -14,7 +14,7 @@ Este documento define a arquitetura fullstack completa para o RF360 - Marketplac
 A arquitetura foi projetada para suportar:
 - Atendimento automatizado via WhatsApp
 - Dashboard web para técnicos, atendentes e administradores
-- Sistema de gamificação e reputação
+- Sistema de gamificaçêo e reputaçêo
 - Matching inteligente entre clientes e técnicos
 - Escalabilidade para milhares de usuários simultâneos
 
@@ -26,9 +26,9 @@ O projeto será iniciado do zero utilizando as melhores práticas e ferramentas 
 
 ### 1.2 Change Log
 
-| Data | Versão | Descrição | Autor |
+| Data | Versêo | Descriçêo | Autor |
 |------|--------|-----------|-------|
-| 22/01/2026 | 1.0 | Criação inicial da arquitetura | Winston (Architect) |
+| 22/01/2026 | 1.0 | Criaçêo inicial da arquitetura | Winston (Architect) |
 
 ---
 
@@ -36,7 +36,7 @@ O projeto será iniciado do zero utilizando as melhores práticas e ferramentas 
 
 ### 2.1 Technical Summary
 
-O RF360 utiliza uma arquitetura **Monolith Modular** com **Next.js 14+** como framework fullstack, combinando Server Components, API Routes e Server Actions. O backend é complementado pelo **Supabase** como Backend-as-a-Service, fornecendo PostgreSQL, autenticação, realtime e storage. A automação de WhatsApp é gerenciada pelo **n8n Cloud**, que orquestra webhooks e notificações.
+O RF360 utiliza uma arquitetura **Monolith Modular** com **Next.js 14+** como framework fullstack, combinando Server Components, API Routes e Server Actions. O backend é complementado pelo **Supabase** como Backend-as-a-Service, fornecendo PostgreSQL, autenticaçêo, realtime e storage. A automaçêo de WhatsApp é gerenciada pelo **n8n Cloud**, que orquestra webhooks e notificações.
 
 A infraestrutura é hospedada na **Vercel** (frontend + API) com **Supabase Cloud** (banco de dados + serviços), oferecendo escalabilidade automática, deploy contínuo e custo otimizado para MVP. Esta arquitetura permite desenvolvimento rápido enquanto mantém caminho claro para escala.
 
@@ -51,7 +51,7 @@ A infraestrutura é hospedada na **Vercel** (frontend + API) com **Supabase Clou
 - **Upstash:** Redis para rate limiting e cache (opcional)
 
 **Deployment Regions:**
-- **Primary:** São Paulo (GRU) - Vercel + Supabase
+- **Primary:** Sêo Paulo (GRU) - Vercel + Supabase
 - **CDN:** Global Edge Network (Vercel)
 
 ### 2.3 Repository Structure
@@ -136,17 +136,17 @@ graph TB
 
 ### 2.5 Architectural Patterns
 
-- **Server-First Architecture:** Utilização de React Server Components e Server Actions para minimizar JavaScript no cliente, melhor SEO e performance inicial. _Rationale:_ Next.js 14+ oferece este paradigma nativamente, reduzindo bundle size e melhorando Core Web Vitals.
+- **Server-First Architecture:** Utilizaçêo de React Server Components e Server Actions para minimizar JavaScript no cliente, melhor SEO e performance inicial. _Rationale:_ Next.js 14+ oferece este paradigma nativamente, reduzindo bundle size e melhorando Core Web Vitals.
 
-- **Repository Pattern:** Abstração da camada de acesso a dados via Prisma Client encapsulado em services. _Rationale:_ Facilita testes, manutenção e eventual migração de banco de dados.
+- **Repository Pattern:** Abstraçêo da camada de acesso a dados via Prisma Client encapsulado em services. _Rationale:_ Facilita testes, manutençêo e eventual migraçêo de banco de dados.
 
-- **Event-Driven Notifications:** Sistema de eventos para notificações WhatsApp via n8n, desacoplando lógica de negócio de delivery. _Rationale:_ Permite retry, logging e evolução independente do canal de notificação.
+- **Event-Driven Notifications:** Sistema de eventos para notificações WhatsApp via n8n, desacoplando lógica de negócio de delivery. _Rationale:_ Permite retry, logging e evoluçêo independente do canal de notificaçêo.
 
-- **Optimistic UI:** Updates otimistas no frontend com rollback em caso de erro. _Rationale:_ Melhora percepção de performance para ações do usuário.
+- **Optimistic UI:** Updates otimistas no frontend com rollback em caso de erro. _Rationale:_ Melhora percepçêo de performance para ações do usuário.
 
 - **BFF Pattern (Backend for Frontend):** API Routes do Next.js atuam como BFF, agregando dados e formatando para necessidades específicas do frontend. _Rationale:_ Reduz over-fetching e simplifica lógica do cliente.
 
-- **Feature-Based Organization:** Código organizado por feature/domínio ao invés de tipo técnico. _Rationale:_ Facilita manutenção, onboarding e isolamento de mudanças.
+- **Feature-Based Organization:** Código organizado por feature/domínio ao invés de tipo técnico. _Rationale:_ Facilita manutençêo, onboarding e isolamento de mudanças.
 
 ---
 
@@ -158,7 +158,7 @@ graph TB
 |----------|------------|---------|---------|-----------|
 | Frontend Language | TypeScript | 5.3+ | Type safety | Reduz bugs, melhor DX, autocomplete |
 | Frontend Framework | Next.js | 14.1+ | Fullstack React | SSR, RSC, API Routes, melhor ecossistema |
-| UI Component Library | Shadcn/ui | Latest | Componentes base | Acessível, customizável, não é dependência |
+| UI Component Library | Shadcn/ui | Latest | Componentes base | Acessível, customizável, nêo é dependência |
 | CSS Framework | TailwindCSS | 3.4+ | Styling | Produtividade, consistência, purge automático |
 | State Management | Zustand | 4.5+ | Client state | Simples, performático, TypeScript nativo |
 | Server State | TanStack Query | 5.0+ | Data fetching | Cache, mutations, devtools |
@@ -170,7 +170,7 @@ graph TB
 | Cache | Upstash Redis | Latest | Rate limiting, sessions | Serverless-friendly, pay-per-use |
 | File Storage | Supabase Storage | Latest | Images, documents | Integrado, CDN, transformations |
 | Authentication | Supabase Auth | Latest | User auth | JWT, OAuth, Row Level Security |
-| Payments | Stripe | Latest | Subscriptions | Confiável, boa documentação |
+| Payments | Stripe | Latest | Subscriptions | Confiável, boa documentaçêo |
 | Frontend Testing | Vitest + Testing Library | Latest | Unit/Integration | Rápido, compatível com Jest |
 | E2E Testing | Playwright | Latest | End-to-end | Cross-browser, confiável |
 | Build Tool | Turborepo | Latest | Monorepo | Cache, parallel tasks |
@@ -194,7 +194,7 @@ graph TB
 - `id`: UUID - Identificador único
 - `email`: String - Email único
 - `role`: Enum - CLIENTE, TECNICO, ATENDENTE, ADMIN
-- `createdAt`: DateTime - Data de criação
+- `createdAt`: DateTime - Data de criaçêo
 
 ```typescript
 interface User {
@@ -228,7 +228,7 @@ interface Tecnico {
   documento: string; // CPF ou CNPJ
   documentoVerificado: boolean;
 
-  // Localização
+  // Localizaçêo
   cep: string;
   cidade: string;
   estado: string;
@@ -270,7 +270,7 @@ interface Cliente {
   userId: string;
   cpf: string | null;
 
-  // Localização
+  // Localizaçêo
   cep: string | null;
   cidade: string | null;
   estado: string | null;
@@ -331,7 +331,7 @@ interface TecnicoServico {
   observacoes: string | null;
 
   isActive: boolean;
-  ordem: number; // Para ordenação no perfil
+  ordem: number; // Para ordenaçêo no perfil
 
   createdAt: Date;
   updatedAt: Date;
@@ -432,7 +432,7 @@ interface Avaliacao {
   nota: number; // 1-5
   comentario: string | null;
 
-  // Moderação
+  // Moderaçêo
   isAprovada: boolean;
   motivoRejeicao: string | null;
 
@@ -442,7 +442,7 @@ interface Avaliacao {
 
 ### 4.9 Badge
 
-**Purpose:** Definição de badges disponíveis no sistema.
+**Purpose:** Definiçêo de badges disponíveis no sistema.
 
 ```typescript
 interface Badge {
@@ -491,7 +491,7 @@ interface Conversa {
   id: string;
 
   telefone: string; // E.164 format
-  clienteId: string | null; // Pode não ter cliente ainda
+  clienteId: string | null; // Pode nêo ter cliente ainda
 
   // Estado da máquina de estados
   estado: ConversaEstado;
@@ -540,7 +540,7 @@ interface Mensagem {
 
 ### 4.13 Plano
 
-**Purpose:** Definição de planos de assinatura.
+**Purpose:** Definiçêo de planos de assinatura.
 
 ```typescript
 interface Plano {
@@ -573,7 +573,7 @@ interface Plano {
 
 ### 5.1 REST API Overview
 
-A API segue convenções REST com endpoints organizados por domínio. Autenticação via JWT (Supabase Auth).
+A API segue convenções REST com endpoints organizados por domínio. Autenticaçêo via JWT (Supabase Auth).
 
 ### 5.2 OpenAPI Specification
 
@@ -758,7 +758,7 @@ paths:
   # Avaliações
   /avaliacoes:
     post:
-      summary: Criar avaliação
+      summary: Criar avaliaçêo
       tags: [Avaliacoes]
       security:
         - bearerAuth: []
@@ -867,19 +867,19 @@ paths:
 
 ### 6.2 Authentication Service
 
-**Responsibility:** Gerenciamento de autenticação e autorização.
+**Responsibility:** Gerenciamento de autenticaçêo e autorizaçêo.
 
 **Key Interfaces:**
 - Supabase Auth para login/signup
 - JWT tokens para API
 - Row Level Security no Postgres
-- Middleware de proteção de rotas
+- Middleware de proteçêo de rotas
 
 **Dependencies:** Supabase Auth
 
 ### 6.3 Database Service
 
-**Responsibility:** Acesso e manipulação de dados.
+**Responsibility:** Acesso e manipulaçêo de dados.
 
 **Key Interfaces:**
 - Prisma Client para queries
@@ -890,7 +890,7 @@ paths:
 
 ### 6.4 WhatsApp Integration Service
 
-**Responsibility:** Comunicação bidirecional via WhatsApp.
+**Responsibility:** Comunicaçêo bidirecional via WhatsApp.
 
 **Key Interfaces:**
 - n8n workflows para processamento
@@ -907,7 +907,7 @@ paths:
 **Key Interfaces:**
 - Upload de imagens de perfil
 - Upload de fotos de aparelhos
-- Upload de documentos para verificação
+- Upload de documentos para verificaçêo
 
 **Dependencies:** Supabase Storage
 
@@ -1001,7 +1001,7 @@ graph TB
 - `GET /{phone-number-id}` - Info do número
 - `POST /{waba-id}/message_templates` - Criar template
 
-**Integration Notes:** Integração via n8n Cloud para simplificar webhooks e retry logic.
+**Integration Notes:** Integraçêo via n8n Cloud para simplificar webhooks e retry logic.
 
 ### 7.2 Stripe API
 
@@ -1065,7 +1065,7 @@ sequenceDiagram
     N8N->>API: POST /api/webhooks/whatsapp
     API->>DB: Salvar modelo, Estado: ORCAMENTO_PROBLEMA
     N8N->>WA: "Qual o problema?"
-    WA->>C: [Tela] [Bateria] [Não Liga] [Outro]
+    WA->>C: [Tela] [Bateria] [Nêo Liga] [Outro]
 
     C->>WA: Clica em "Tela"
     WA->>N8N: Webhook
@@ -1076,7 +1076,7 @@ sequenceDiagram
     WA->>C: [Agendar] [Ver Técnicos] [Falar]
 ```
 
-### 8.2 Fluxo de Criação de OS
+### 8.2 Fluxo de Criaçêo de OS
 
 ```mermaid
 sequenceDiagram
@@ -1088,18 +1088,18 @@ sequenceDiagram
     participant C as Cliente
 
     T->>FE: Clica "Nova OS"
-    FE->>FE: Abre modal de criação
+    FE->>FE: Abre modal de criaçêo
     T->>FE: Preenche dados (cliente, aparelho, defeito)
     FE->>API: POST /api/ordens
     API->>DB: Criar OrdemServico (status: RECEBIDO)
     API->>DB: Criar OSEvento
-    API->>N8N: Trigger notificação
+    API->>N8N: Trigger notificaçêo
     N8N->>C: WhatsApp: "Sua OS #RF-xxx foi criada!"
     API-->>FE: OS criada
     FE->>FE: Redireciona para detalhe da OS
 ```
 
-### 8.3 Fluxo de Atualização de Status
+### 8.3 Fluxo de Atualizaçêo de Status
 
 ```mermaid
 sequenceDiagram
@@ -1113,12 +1113,12 @@ sequenceDiagram
 
     T->>FE: Clica "Marcar como Concluído"
     FE->>API: POST /api/ordens/{id}/status
-    API->>API: Validar transição de status
+    API->>API: Validar transiçêo de status
     API->>DB: Atualizar OrdemServico.status
     API->>DB: Criar OSEvento
     DB->>RT: Broadcast change
     RT->>FE: Realtime update
-    API->>N8N: Trigger notificação
+    API->>N8N: Trigger notificaçêo
     N8N->>C: WhatsApp: "Seu aparelho está pronto! Retirada: [endereço]"
     API-->>FE: Status atualizado
     FE->>FE: Atualiza UI (optimistic já aplicado)
@@ -1235,7 +1235,7 @@ model Tecnico {
   documento           String
   documentoVerificado Boolean @default(false)
 
-  // Localização
+  // Localizaçêo
   cep                String
   cidade             String
   estado             String
@@ -1724,11 +1724,11 @@ export const useAuthStore = create<AuthState>()(
 /dashboard/perfil           # Meu perfil
 /dashboard/servicos         # Meus serviços
 /dashboard/relatorios       # Relatórios
-/dashboard/plano            # Gestão do plano
+/dashboard/plano            # Gestêo do plano
 
 # Admin
 /admin                      # Dashboard admin
-/admin/tecnicos             # Gestão de técnicos
+/admin/tecnicos             # Gestêo de técnicos
 /admin/tecnicos/[id]        # Detalhe do técnico
 /admin/catalogo             # Catálogo de serviços
 /admin/relatorios           # Relatórios globais
@@ -2039,9 +2039,9 @@ export const ordemService = {
       include: { cliente: { include: { user: true } } },
     });
 
-    if (!ordem) throw new NotFoundError('Ordem não encontrada');
+    if (!ordem) throw new NotFoundError('Ordem nêo encontrada');
 
-    // Validar transição de status
+    // Validar transiçêo de status
     this.validateStatusTransition(ordem.status, newStatus);
 
     const updated = await prisma.$transaction(async (tx) => {
@@ -2090,7 +2090,7 @@ export const ordemService = {
 
     if (!transitions[current].includes(next)) {
       throw new ValidationError(
-        `Transição inválida: ${current} -> ${next}`
+        `Transiçêo inválida: ${current} -> ${next}`
       );
     }
   },
@@ -2127,7 +2127,7 @@ export async function requireAuth() {
   const { data: { session } } = await supabase.auth.getSession();
 
   if (!session) {
-    throw new UnauthorizedError('Não autenticado');
+    throw new UnauthorizedError('Nêo autenticado');
   }
 
   const user = await prisma.user.findUnique({
@@ -2355,11 +2355,11 @@ NEXT_PUBLIC_APP_URL=http://localhost:3000
 **Backend Deployment:**
 - **Platform:** Vercel (Serverless Functions)
 - **Build:** Automático com Next.js API Routes
-- **Regions:** São Paulo (GRU) primary
+- **Regions:** Sêo Paulo (GRU) primary
 
 **Database:**
 - **Platform:** Supabase Cloud
-- **Region:** São Paulo
+- **Region:** Sêo Paulo
 - **Backups:** Automático diário
 
 ### 14.2 CI/CD Pipeline
@@ -2437,7 +2437,7 @@ jobs:
 
 **Frontend Security:**
 - CSP Headers: Configurado via next.config.js
-- XSS Prevention: React sanitiza por padrão + DOMPurify para HTML dinâmico
+- XSS Prevention: React sanitiza por padrêo + DOMPurify para HTML dinâmico
 - Secure Storage: Tokens em httpOnly cookies (Supabase Auth)
 
 **Backend Security:**
@@ -2520,7 +2520,7 @@ describe('ordemService', () => {
     it('should reject invalid transition RECEBIDO -> CONCLUIDO', () => {
       expect(() =>
         ordemService.validateStatusTransition('RECEBIDO', 'CONCLUIDO')
-      ).toThrow('Transição inválida');
+      ).toThrow('Transiçêo inválida');
     });
   });
 
@@ -2613,7 +2613,7 @@ test.describe('Ordem de Serviço Flow', () => {
 - **Error Handling:** Todos API routes devem usar `handleApiError`
 - **State Updates:** Nunca mutar estado diretamente - usar immer ou spread
 - **Imports:** Usar path aliases (`@/`) ao invés de imports relativos longos
-- **Server Components:** Preferir Server Components por padrão, usar 'use client' apenas quando necessário
+- **Server Components:** Preferir Server Components por padrêo, usar 'use client' apenas quando necessário
 
 ### 17.2 Naming Conventions
 
@@ -2659,10 +2659,10 @@ export function handleError(error: unknown) {
         window.location.href = '/login';
         break;
       case 403:
-        toast.error('Você não tem permissão para esta ação');
+        toast.error('Você nêo tem permissêo para esta açêo');
         break;
       case 404:
-        toast.error('Recurso não encontrado');
+        toast.error('Recurso nêo encontrado');
         break;
       case 422:
         toast.error(error.message);
@@ -2671,7 +2671,7 @@ export function handleError(error: unknown) {
         toast.error('Ocorreu um erro. Tente novamente.');
     }
   } else {
-    toast.error('Erro de conexão. Verifique sua internet.');
+    toast.error('Erro de conexêo. Verifique sua internet.');
   }
 }
 ```
@@ -2765,7 +2765,7 @@ export function handleApiError(error: unknown) {
 
 ## 20. Checklist Results Report
 
-*A ser preenchido após execução do architect-checklist*
+*A ser preenchido após execuçêo do architect-checklist*
 
 ---
 

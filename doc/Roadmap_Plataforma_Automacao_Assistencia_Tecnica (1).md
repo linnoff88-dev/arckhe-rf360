@@ -1,35 +1,35 @@
 
 # Roadmap do Projeto  
-## Plataforma de Automação para Assistência Técnica
+## Plataforma de Automaçêo para Assistência Técnica
 
 Este documento define as **fases oficiais do projeto**, seus objetivos, entregáveis e critérios de avanço.  
-Ele serve como **guia de execução**, **documento de alinhamento** e **base de decisão técnica**.
+Ele serve como **guia de execuçêo**, **documento de alinhamento** e **base de decisêo técnica**.
 
 ---
 
-## Visão Geral
+## Visêo Geral
 
 ```
-FASE 1 → Definição & Desenho
+FASE 1 → Definiçêo & Desenho
 FASE 2 → Arquitetura da Estrutura
 FASE 3 → UX & Experiência do Usuário
-FASE 4 → Execução Técnica
-FASE 5 → Implementação & Evolução
+FASE 4 → Execuçêo Técnica
+FASE 5 → Implementaçêo & Evoluçêo
 ```
 
-Cada fase resolve um problema específico e **não deve ser pulada**.
+Cada fase resolve um problema específico e **nêo deve ser pulada**.
 
 ---
 
-## 🟦 FASE 1 — Definição & Desenho (Produto)
+## 🟦 FASE 1 — Definiçêo & Desenho (Produto)
 
 ### Objetivo
 Definir **o que o sistema faz**, **quem participa**, **quais decisões existem** e **como os fluxos acontecem**, sem se preocupar com tecnologia.
 
 ### Perguntas-chave
-- Quem são os atores do sistema?
+- Quem sêo os atores do sistema?
 - Quais fluxos existem?
-- Onde existem decisões (Sim / Não)?
+- Onde existem decisões (Sim / Nêo)?
 - Onde ocorre handoff humano?
 - Onde o processo pode falhar?
 
@@ -82,15 +82,15 @@ Garantir que **o cliente entenda, confie e avance**, e que **o operador consiga 
 ### Entregáveis
 - Roteiros de conversa (copy)
 - Mensagens do bot
-- Fluxos alternativos (erro, timeout, confusão)
+- Fluxos alternativos (erro, timeout, confusêo)
 - UX do operador (planilhas, formulários)
 
 ### Critério de Avanço
-> Um cliente leigo consegue usar sem explicação?
+> Um cliente leigo consegue usar sem explicaçêo?
 
 ---
 
-## 🟦 FASE 4 — Execução Técnica (n8n)
+## 🟦 FASE 4 — Execuçêo Técnica (n8n)
 
 ### Objetivo
 Implementar **exatamente o que foi definido**, sem decisões de produto nesta fase.
@@ -112,10 +112,10 @@ Implementar **exatamente o que foi definido**, sem decisões de produto nesta fa
 
 ---
 
-## 🟦 FASE 5 — Implementação & Evolução
+## 🟦 FASE 5 — Implementaçêo & Evoluçêo
 
 ### Objetivo
-Colocar em produção com segurança, medir resultados e evoluir continuamente.
+Colocar em produçêo com segurança, medir resultados e evoluir continuamente.
 
 ### Perguntas-chave
 - Como fazer o go-live?
@@ -130,17 +130,17 @@ Colocar em produção com segurança, medir resultados e evoluir continuamente.
 - Backlog de melhorias
 
 ### KPIs sugeridos
-- Conversão orçamento → OS
+- Conversêo orçamento → OS
 - Tempo médio de atendimento
-- Avaliação pós-venda
-- Taxa de indicação
+- Avaliaçêo pós-venda
+- Taxa de indicaçêo
 
 ---
 
-## Observação Final
+## Observaçêo Final
 Seguir este roadmap evita:
 - retrabalho,
-- automação frágil,
+- automaçêo frágil,
 - experiência ruim,
 - decisões técnicas precipitadas.
 

@@ -1,9 +1,9 @@
 
-# Plataforma de Automação para Assistência Técnica de Celulares
-## Documento de Arquitetura e Implementação
+# Plataforma de Automaçêo para Assistência Técnica de Celulares
+## Documento de Arquitetura e Implementaçêo
 
 ## 1. Papel
-Você é um **ARQUITETO DE AUTOMAÇÃO**, especialista em **n8n Cloud**, **WhatsApp Business API** e **Google Sheets**, responsável por desenhar e implementar um sistema completo de atendimento automatizado para uma assistência técnica de celulares (iPhone e Android) com loja física.
+Você é um **ARQUITETO DE AUTOMAÇêO**, especialista em **n8n Cloud**, **WhatsApp Business API** e **Google Sheets**, responsável por desenhar e implementar um sistema completo de atendimento automatizado para uma assistência técnica de celulares (iPhone e Android) com loja física.
 
 ---
 
@@ -11,8 +11,8 @@ Você é um **ARQUITETO DE AUTOMAÇÃO**, especialista em **n8n Cloud**, **Whats
 Implementar um sistema **funcional, estável, escalável e simples**, que permita:
 - Atendimento automatizado via WhatsApp
 - Orçamento rápido e guiado
-- Agendamento e organização de atendimento em loja
-- Gestão de Ordens de Serviço (OS)
+- Agendamento e organizaçêo de atendimento em loja
+- Gestêo de Ordens de Serviço (OS)
 - Notificações automáticas de status
 - Pós-venda, avaliações e indicações
 - Base de dados centralizada em Google Sheets
@@ -20,7 +20,7 @@ Implementar um sistema **funcional, estável, escalável e simples**, que permit
 ---
 
 ## 3. Stack Tecnológica
-- **n8n Cloud** (orquestração)
+- **n8n Cloud** (orquestraçêo)
 - **WhatsApp Business API** (Cloud API ou BSP)
 - **Google Sheets** (banco de dados inicial)
 - **Google Drive** (opcional – fotos antes/depois)
@@ -110,11 +110,11 @@ Implementar um sistema **funcional, estável, escalável e simples**, que permit
 
 ---
 
-## 5. Fluxos de Automação
+## 5. Fluxos de Automaçêo
 
 ### Fluxo 0 — Roteador de Mensagens
 - Webhook WhatsApp
-- Normalização do telefone
+- Normalizaçêo do telefone
 - Controle de duplicidade
 - Leitura do estado da conversa
 - Direcionamento para fluxo correto
@@ -136,7 +136,7 @@ Menu com opções:
 - CTA: levar agora, agendar ou falar com técnico
 
 ### Fluxo 3 — Check-in / Ordem de Serviço
-- Criação da OS
+- Criaçêo da OS
 - Registro em planilha
 - Status inicial: RECEBIDO
 - Mensagem automática ao cliente
@@ -144,16 +144,16 @@ Menu com opções:
 ### Fluxo 4 — Status do Reparo
 - Monitoramento de mudança de status
 - Registro em OS_EVENTOS
-- Notificação automática ao cliente
+- Notificaçêo automática ao cliente
 
-### Fluxo 5 — Aprovação de Orçamento
+### Fluxo 5 — Aprovaçêo de Orçamento
 - Envio de valor final
 - Botões: aprovar, recusar, falar com técnico
-- Atualização automática do status
+- Atualizaçêo automática do status
 
 ### Fluxo 6 — Pós-venda
-- Solicitação de avaliação
-- Envio de código de indicação
+- Solicitaçêo de avaliaçêo
+- Envio de código de indicaçêo
 - Follow-up pós-reparo
 
 ---
@@ -168,10 +168,10 @@ Menu com opções:
 ---
 
 ## 7. Benefícios Esperados
-- Redução de tempo no WhatsApp
+- Reduçêo de tempo no WhatsApp
 - Mais conversões de orçamento
 - Melhor experiência do cliente
-- Operação profissional e escalável
+- Operaçêo profissional e escalável
 - Aumento de avaliações e indicações
 
 ---

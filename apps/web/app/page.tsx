@@ -33,14 +33,14 @@ export default function Home() {
       <section className="container mx-auto px-4 py-20 text-center">
         <div className="mx-auto max-w-3xl">
           <span className="mb-4 inline-block rounded-full bg-primary-100 px-4 py-1 text-sm font-medium text-primary-700">
-            Em Construção
+            Em Construçêo
           </span>
           <h1 className="mb-6 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl md:text-6xl">
             Encontre o melhor técnico para seus{" "}
             <span className="text-primary-600">eletrônicos</span>
           </h1>
           <p className="mb-8 text-lg text-gray-600">
-            Conectamos você aos melhores técnicos especializados da sua região.
+            Conectamos você aos melhores técnicos especializados da sua regiêo.
             Celulares, notebooks, TVs, videogames e mais. Orçamento rápido via WhatsApp,
             avaliações verificadas e acompanhamento em tempo real.
           </p>
@@ -67,8 +67,8 @@ export default function Home() {
               Técnicos Verificados
             </h3>
             <p className="text-gray-600">
-              Todos os profissionais passam por validação de documentos e
-              avaliação de qualidade.
+              Todos os profissionais passam por validaçêo de documentos e
+              avaliaçêo de qualidade.
             </p>
           </div>
           <div className="rounded-xl bg-white p-6 shadow-sm">
@@ -91,7 +91,7 @@ export default function Home() {
               Perto de Você
             </h3>
             <p className="text-gray-600">
-              Encontre técnicos na sua região que atendem em domicílio ou em
+              Encontre técnicos na sua regiêo que atendem em domicílio ou em
               loja.
             </p>
           </div>
@@ -106,7 +106,7 @@ export default function Home() {
           </h2>
           <p className="mb-6 text-primary-100">
             Cadastre-se gratuitamente e comece a receber clientes ainda hoje.
-            Sem taxa por lead, apenas comissão sobre serviços realizados.
+            Sem taxa por lead, apenas comissêo sobre serviços realizados.
           </p>
           <button className="rounded-lg bg-white px-6 py-3 font-medium text-primary-600 hover:bg-primary-50">
             Cadastrar como Técnico
