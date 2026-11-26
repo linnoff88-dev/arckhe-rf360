@@ -2261,7 +2261,7 @@ pnpm >= 8.0.0
 
 ```bash
 # Clone repository
-git clone https://github.com/inematds/RF360.git
+git clone https://github.com/linnoff88-dev/RF360.git
 cd RF360
 
 # Install dependencies

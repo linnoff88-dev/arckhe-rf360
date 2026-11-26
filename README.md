@@ -46,7 +46,7 @@ RF360/
 ### 1. Clone o repositêÂ³rio
 
 ```bash
-git clone git@github.com:inematds/RF360.git
+git clone git@github.com:linnoff88-dev/RF360.git
 cd RF360
 ```
 
