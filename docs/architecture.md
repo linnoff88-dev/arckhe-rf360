@@ -61,7 +61,7 @@ A infraestrutura é hospedada na **Vercel** (frontend + API) com **Supabase Clou
 **Package Organization:** Apps + Packages compartilhados
 
 ```
-RF360/
+arckhe-RF360/
 ├── apps/
 │   └── web/              # Next.js application (frontend + API)
 ├── packages/
@@ -2164,7 +2164,7 @@ export async function requireRole(
 ## 12. Unified Project Structure
 
 ```plaintext
-RF360/
+arckhe-RF360/
 ├── .github/
 │   └── workflows/
 │       ├── ci.yml                # Lint, type-check, test

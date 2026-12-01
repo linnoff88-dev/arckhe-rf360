@@ -17,7 +17,7 @@ Plataforma que conecta clientes a têÂ©cnicos especializados em reparo de el
 ## Estrutura do Projeto
 
 ```
-RF360/
+arckhe-RF360/
 ê¢âÅê¢ââ¬ê¢ââ¬ apps/
 ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ web/                 # Next.js frontend
 ê¢ââ       ê¢âÅê¢ââ¬ê¢ââ¬ app/             # App Router pages
