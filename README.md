@@ -1,8 +1,10 @@
-ï»¿# RF360 - Marketplace de TêÂ©cnicos de EletrêÂ´nica
+[![arckhe-RF360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-RF360/)
 
-Plataforma que conecta clientes a têÂ©cnicos especializados em reparo de eletrêÂ´nicos (celulares, notebooks, TVs, videogames, tablets, computadores e mais). Inclui orêÂ§amento automêÂ¡tico via WhatsApp, dashboard para têÂ©cnicos, sistema de avaliaêÂ§êÂµes e gamificaêÂ§êÂ£o.
+# RF360 - Marketplace de Técnicos de Eletrônica
 
-## Stack TecnolêÂ³gico
+Plataforma que conecta clientes a técnicos especializados em reparo de eletrônicos (celulares, notebooks, TVs, videogames, tablets, computadores e mais). Inclui orçamento automático via WhatsApp, dashboard para técnicos, sistema de avaliações e gamificação.
+
+## Stack Tecnológico
 
 - **Frontend:** Next.js 14+ (App Router), React 18, TypeScript
 - **Styling:** TailwindCSS, Shadcn/ui
@@ -11,30 +13,30 @@ Plataforma que conecta clientes a têÂ©cnicos especializados em reparo de el
 - **Auth:** Supabase Auth
 - **Realtime:** Supabase Realtime
 - **Storage:** Supabase Storage
-- **AutomaêÂ§êÂ£o:** n8n Cloud (WhatsApp)
+- **Automação:** n8n Cloud (WhatsApp)
 - **Deploy:** Vercel
 
 ## Estrutura do Projeto
 
 ```
-arckhe-RF360/
-ê¢âÅê¢ââ¬ê¢ââ¬ apps/
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ web/                 # Next.js frontend
-ê¢ââ       ê¢âÅê¢ââ¬ê¢ââ¬ app/             # App Router pages
-ê¢ââ       ê¢âÅê¢ââ¬ê¢ââ¬ components/      # Componentes React
-ê¢ââ       ê¢ââê¢ââ¬ê¢ââ¬ lib/             # UtilitêÂ¡rios
-ê¢âÅê¢ââ¬ê¢ââ¬ packages/
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ database/            # Prisma schema e client
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ ui/                  # Componentes UI compartilhados
-ê¢âÅê¢ââ¬ê¢ââ¬ docs/                    # DocumentaêÂ§êÂ£o do projeto
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ prd.md               # Product Requirements Document
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ architecture.md      # Arquitetura têÂ©cnica
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ front-end-spec.md    # EspecificaêÂ§êÂ£o de UI
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ backlog.md           # Backlog priorizado
-ê¢ââê¢ââ¬ê¢ââ¬ doc/                     # Documentos originais
+RF360/
+├── apps/
+│   └── web/                 # Next.js frontend
+│       ├── app/             # App Router pages
+│       ├── components/      # Componentes React
+│       └── lib/             # Utilitários
+├── packages/
+│   ├── database/            # Prisma schema e client
+│   └── ui/                  # Componentes UI compartilhados
+├── docs/                    # Documentação do projeto
+│   ├── prd.md               # Product Requirements Document
+│   ├── architecture.md      # Arquitetura técnica
+│   ├── front-end-spec.md    # Especificação de UI
+│   └── backlog.md           # Backlog priorizado
+└── doc/                     # Documentos originais
 ```
 
-## PrêÂ©-requisitos
+## Pré-requisitos
 
 - Node.js 20+
 - npm 10+ ou pnpm
@@ -43,20 +45,20 @@ arckhe-RF360/
 
 ## Setup Local
 
-### 1. Clone o repositêÂ³rio
+### 1. Clone o repositório
 
 ```bash
 git clone git@github.com:linnoff88-dev/RF360.git
 cd RF360
 ```
 
-### 2. Instale as dependêÂªncias
+### 2. Instale as dependências
 
 ```bash
 npm install
 ```
 
-### 3. Configure as variêÂ¡veis de ambiente
+### 3. Configure as variáveis de ambiente
 
 ```bash
 cp .env.example .env.local
@@ -89,48 +91,44 @@ npm run dev
 
 Acesse [http://localhost:3000](http://localhost:3000)
 
-## Scripts DisponêÂ­veis
+## Scripts Disponíveis
 
-| Comando | DescriêÂ§êÂ£o |
+| Comando | Descrição |
 |---------|-----------|
 | `npm run dev` | Inicia o servidor de desenvolvimento |
-| `npm run build` | Gera build de produêÂ§êÂ£o |
+| `npm run build` | Gera build de produção |
 | `npm run lint` | Executa o linter |
 | `npm run type-check` | Verifica tipos TypeScript |
 | `npm run db:generate` | Gera Prisma Client |
 | `npm run db:push` | Aplica schema no banco |
 | `npm run db:seed` | Popula banco com dados iniciais |
 
-## ConfiguraêÂ§êÂ£o do Supabase
+## Configuração do Supabase
 
 1. Crie um projeto em [supabase.com](https://supabase.com)
 2. Habilite Row Level Security (RLS) nas tabelas
-3. Configure Storage buckets: `avatars` (pêÂºblico), `documentos` (privado), `os-fotos` (privado)
-4. Configure Authentication providers conforme necessêÂ¡rio
+3. Configure Storage buckets: `avatars` (público), `documentos` (privado), `os-fotos` (privado)
+4. Configure Authentication providers conforme necessário
 
-## DocumentaêÂ§êÂ£o
+## Documentação
 
 - [PRD - Requisitos do Produto](./docs/prd.md)
-- [Arquitetura TêÂ©cnica](./docs/architecture.md)
-- [EspecificaêÂ§êÂ£o de UI](./docs/front-end-spec.md)
+- [Arquitetura Técnica](./docs/architecture.md)
+- [Especificação de UI](./docs/front-end-spec.md)
 - [Backlog Priorizado](./docs/backlog.md)
 
 ## Roadmap MVP
 
-1. **Sprint 1:** FundaêÂ§êÂ£o (Setup, Schema, Auth, Layout)
-2. **Sprint 2:** MêÂ³dulo TêÂ©cnico (Cadastro, Perfil, Dashboard)
-3. **Sprint 3:** Ordens de ServiêÂ§o (CRUD, Status, Timeline)
-4. **Sprint 4:** WhatsApp Core (Webhook, FSM, NotificaêÂ§êÂµes)
-5. **Sprint 5:** Matching e OrêÂ§amento AutomêÂ¡tico
+1. **Sprint 1:** Fundação (Setup, Schema, Auth, Layout)
+2. **Sprint 2:** Módulo Técnico (Cadastro, Perfil, Dashboard)
+3. **Sprint 3:** Ordens de Serviço (CRUD, Status, Timeline)
+4. **Sprint 4:** WhatsApp Core (Webhook, FSM, Notificações)
+5. **Sprint 5:** Matching e Orçamento Automático
 
-## LicenêÂ§a
+## Licença
 
-ProprietêÂ¡rio - Todos os direitos reservados.
+Proprietário - Todos os direitos reservados.
 
 ---
 
 Desenvolvido com [BMAD Method](https://github.com/bmadcode/bmad-method)
-
----
-
-Projeto  - ARCKHÉe
