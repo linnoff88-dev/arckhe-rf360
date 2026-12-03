@@ -61,7 +61,7 @@ A infraestrutura é hospedada na **Vercel** (frontend + API) com **Supabase Clou
 **Package Organization:** Apps + Packages compartilhados
 
 ```
-arckhe-RF360/
+arckhe-rf360/
 ├── apps/
 │   └── web/              # Next.js application (frontend + API)
 ├── packages/
@@ -2164,7 +2164,7 @@ export async function requireRole(
 ## 12. Unified Project Structure
 
 ```plaintext
-arckhe-RF360/
+arckhe-rf360/
 ├── .github/
 │   └── workflows/
 │       ├── ci.yml                # Lint, type-check, test
@@ -2261,7 +2261,7 @@ pnpm >= 8.0.0
 
 ```bash
 # Clone repository
-git clone https://github.com/linnoff88-dev/arckhe-RF360.git
+git clone https://github.com/linnoff88-dev/arckhe-rf360.git
 cd RF360
 
 # Install dependencies

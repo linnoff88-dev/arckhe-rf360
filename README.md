@@ -1,4 +1,4 @@
-[![arckhe-RF360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-RF360/)
+[![arckhe-rf360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rf360/)
 
 # RF360 - Marketplace de Técnicos de Eletrônica
 
